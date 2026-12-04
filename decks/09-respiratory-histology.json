@@ -1,0 +1,120 @@
+{
+ "title": "Respiratory Histology: Airway Wall Layers",
+ "lang": "en",
+ "subject": "Histology",
+ "source": "Respiratory module, histology lab (own wording). Short deck: most of the lab is pictures.",
+ "cards": [
+  {
+   "front": "What epithelium lines the trachea?",
+   "back": "Respiratory epithelium (pseudostratified ciliated columnar).",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "What kind of cartilage supports the trachea?",
+   "back": "16 to 20 C-shaped plates of hyaline cartilage.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "What replaces the cartilage at the back of the trachea?",
+   "back": "The trachealis (smooth) muscle.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "What does the tracheal submucosa contain?",
+   "back": "Mucous and mucoserous glands.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "Name the layers of the tracheal wall from inside out.",
+   "back": "Mucosa, submucosa, fibrocartilaginous layer, adventitia.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "What epithelium lines an intrapulmonary bronchus?",
+   "back": "Respiratory epithelium.",
+   "tags": [
+    "bronchus"
+   ]
+  },
+  {
+   "front": "What layer of the bronchial mucosa is not present in the trachea?",
+   "back": "A smooth muscle layer beneath the lamina propria.",
+   "tags": [
+    "bronchus"
+   ]
+  },
+  {
+   "front": "What does the bronchial submucosa contain?",
+   "back": "Mucoserous glands.",
+   "tags": [
+    "bronchus"
+   ]
+  },
+  {
+   "front": "How is bronchial cartilage arranged?",
+   "back": "As separate cartilage plates around the bronchus.",
+   "tags": [
+    "bronchus"
+   ]
+  },
+  {
+   "front": "What epithelium lines a bronchiole?",
+   "back": "Simple columnar epithelium.",
+   "tags": [
+    "bronchiole"
+   ]
+  },
+  {
+   "front": "How is smooth muscle arranged in a bronchiole?",
+   "back": "In two spiral layers.",
+   "tags": [
+    "bronchiole"
+   ]
+  },
+  {
+   "front": "Do bronchioles have cartilage?",
+   "back": "No. They have smooth muscle and no cartilage.",
+   "tags": [
+    "bronchiole"
+   ]
+  },
+  {
+   "front": "What epithelium lines the alveoli?",
+   "back": "Simple squamous epithelium.",
+   "tags": [
+    "alveoli"
+   ]
+  },
+  {
+   "front": "What fraction of alveolar lining cells are type I pneumocytes?",
+   "back": "About 95 to 97%.",
+   "tags": [
+    "alveoli"
+   ]
+  },
+  {
+   "front": "What is the role of type I pneumocytes?",
+   "back": "They form the thin blood-air barrier for gas exchange.",
+   "tags": [
+    "alveoli"
+   ]
+  },
+  {
+   "front": "What do type II pneumocytes do?",
+   "back": "They secrete surfactant (3 to 5% of lining cells).",
+   "tags": [
+    "alveoli"
+   ]
+  }
+ ]
+}
