@@ -3,7 +3,7 @@
 Free, open-source, Arabic-first flashcards with spaced repetition for medical students.
 Runs in the browser. No account, no server, no tracking. Progress stays on your device.
 
-**Content is written by students, as pull requests.** Each deck is one small JSON file in `decks/`.
+**Content is written by students, as pull requests.** Each deck is one small JSON file in `decks/`. The app lists every file in that folder automatically.
 Adding a deck or fixing a card is a normal PR, so you do not need to know how to code.
 
 ## Run it
@@ -30,7 +30,9 @@ CI runs the same check on every PR.
 - Medical content must be accurate. A reviewer may ask for a source before merging.
 - This is a study aid. It is not medical advice.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+**New here? Follow the short Arabic guide: [ADD_CARDS.md](ADD_CARDS.md).** (Phone-friendly, 5 minutes.)
+
+See also [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
