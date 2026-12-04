@@ -1,0 +1,596 @@
+{
+ "title": "Anatomy: Thoracic Wall, Intercostal Spaces and Larynx",
+ "lang": "en",
+ "subject": "Anatomy",
+ "source": "Respiratory module, anatomy of the thoracic wall and larynx (own wording)",
+ "cards": [
+  {
+   "front": "How many openings does the thoracic cage have?",
+   "back": "Two: the superior thoracic aperture (inlet) and the inferior thoracic aperture (outlet).",
+   "tags": [
+    "thoracic-cage"
+   ]
+  },
+  {
+   "front": "What closes the inferior thoracic aperture?",
+   "back": "The diaphragm.",
+   "tags": [
+    "thoracic-cage"
+   ]
+  },
+  {
+   "front": "What are the three divisions of the thoracic cavity?",
+   "back": "The right pleural cavity, the left pleural cavity and the mediastinum.",
+   "tags": [
+    "thoracic-cage"
+   ]
+  },
+  {
+   "front": "At which vertebral levels does the sternum lie?",
+   "back": "About T3 to T9 (manubrium at T3-T4, body T5-T9).",
+   "tags": [
+    "sternum"
+   ]
+  },
+  {
+   "front": "Name the three parts of the sternum.",
+   "back": "Manubrium, body and xiphoid process.",
+   "tags": [
+    "sternum"
+   ]
+  },
+  {
+   "front": "What is the sternal angle?",
+   "back": "The manubriosternal joint, at the level of the T4-T5 disc.",
+   "tags": [
+    "sternum"
+   ]
+  },
+  {
+   "front": "Why is the sternal angle clinically useful?",
+   "back": "It marks the 2nd costal cartilage, used for counting ribs and locating heart valves.",
+   "tags": [
+    "sternum"
+   ]
+  },
+  {
+   "front": "Which vertebral level is the xiphisternal joint?",
+   "back": "About T9 (xiphoid itself at T10).",
+   "tags": [
+    "sternum"
+   ]
+  },
+  {
+   "front": "Which ribs are true ribs?",
+   "back": "Ribs 1 to 7, attached directly to the sternum.",
+   "tags": [
+    "ribs"
+   ]
+  },
+  {
+   "front": "Which ribs are false ribs?",
+   "back": "Ribs 8 to 10, joined to the cartilage of the rib above.",
+   "tags": [
+    "ribs"
+   ]
+  },
+  {
+   "front": "Which ribs are floating ribs?",
+   "back": "Ribs 11 and 12, free anteriorly.",
+   "tags": [
+    "ribs"
+   ]
+  },
+  {
+   "front": "Which ribs are typical?",
+   "back": "Ribs 3 to 9.",
+   "tags": [
+    "ribs"
+   ]
+  },
+  {
+   "front": "Which ribs are atypical?",
+   "back": "Ribs 1, 2, 10, 11 and 12.",
+   "tags": [
+    "ribs"
+   ]
+  },
+  {
+   "front": "What parts make up the posterior end of a typical rib?",
+   "back": "Head, neck and tubercle.",
+   "tags": [
+    "ribs"
+   ]
+  },
+  {
+   "front": "How many facets does the head of a typical rib have?",
+   "back": "Two, separated by a crest.",
+   "tags": [
+    "ribs"
+   ]
+  },
+  {
+   "front": "What does the costal groove protect?",
+   "back": "The intercostal vein, artery and nerve along the lower border of the rib.",
+   "tags": [
+    "ribs"
+   ]
+  },
+  {
+   "front": "Which border of a rib is sharp?",
+   "back": "The inferior border.",
+   "tags": [
+    "ribs"
+   ]
+  },
+  {
+   "front": "What is special about the first rib?",
+   "back": "It is the shortest and flattest, with a scalene tubercle and grooves for the subclavian vessels.",
+   "tags": [
+    "ribs"
+   ]
+  },
+  {
+   "front": "Which muscle inserts on the scalene tubercle of rib 1?",
+   "back": "Scalenus anterior.",
+   "tags": [
+    "ribs"
+   ]
+  },
+  {
+   "front": "How does the 12th rib differ from the 11th?",
+   "back": "It has no costal groove.",
+   "tags": [
+    "ribs"
+   ]
+  },
+  {
+   "front": "How many thoracic vertebrae are there?",
+   "back": "Twelve.",
+   "tags": [
+    "vertebrae"
+   ]
+  },
+  {
+   "front": "Which thoracic vertebrae are typical?",
+   "back": "T2 to T8.",
+   "tags": [
+    "vertebrae"
+   ]
+  },
+  {
+   "front": "What do typical thoracic vertebral bodies carry?",
+   "back": "Two demifacets on each side for rib heads.",
+   "tags": [
+    "vertebrae"
+   ]
+  },
+  {
+   "front": "What does the transverse process of a thoracic vertebra carry?",
+   "back": "A facet for the tubercle of the rib of the same number.",
+   "tags": [
+    "vertebrae"
+   ]
+  },
+  {
+   "front": "What are the three articulation sites per side between a thoracic vertebra and ribs?",
+   "back": "Superior and inferior costal facets (rib heads) and the transverse costal facet (rib tubercle).",
+   "tags": [
+    "vertebrae"
+   ]
+  },
+  {
+   "front": "What is the nucleus pulposus?",
+   "back": "The gelatinous centre of an intervertebral disc.",
+   "tags": [
+    "vertebrae"
+   ]
+  },
+  {
+   "front": "What is the annulus fibrosus?",
+   "back": "The fibrous ring that surrounds the nucleus pulposus.",
+   "tags": [
+    "vertebrae"
+   ]
+  },
+  {
+   "front": "How many intercostal spaces are there?",
+   "back": "Eleven.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "Which intercostal muscle is most superficial?",
+   "back": "The external intercostal.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "What is the order of the three intercostal muscle layers from outside in?",
+   "back": "External, internal, innermost.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "What is the action of the external intercostal?",
+   "back": "It lifts the ribs up and out, increasing thoracic volume (inspiration).",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "What is the fibre direction of the external intercostal?",
+   "back": "Downward, forward and medially.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "Where do the external intercostals stop anteriorly?",
+   "back": "At the costochondral junction, replaced by the anterior intercostal membrane.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "What is the action of the internal intercostal?",
+   "back": "It pulls the ribs down and in, helping expiration.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "What separates the internal and innermost intercostals?",
+   "back": "The intercostal neurovascular bundle.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "What does the transversus thoracis do?",
+   "back": "It weakly depresses the ribs in expiration.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "Where are the subcostal muscles found?",
+   "back": "In the posterior part of the lower six spaces.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "What is the order of the neurovascular bundle from top to bottom?",
+   "back": "Vein, artery, nerve (VAN).",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "Which element of the bundle is least protected by the costal groove?",
+   "back": "The nerve.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "Which artery gives the upper six anterior intercostal arteries?",
+   "back": "The internal thoracic artery.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "Which artery gives the anterior intercostals of spaces 7 to 9?",
+   "back": "The musculophrenic artery.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "Where does the internal thoracic artery arise?",
+   "back": "From the first part of the subclavian artery.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "How does the internal thoracic artery end?",
+   "back": "At the 6th space, by dividing into musculophrenic and superior epigastric arteries.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "Where do the first two posterior intercostal arteries come from?",
+   "back": "The superior intercostal artery (costocervical trunk).",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "Where do posterior intercostal arteries 3 to 11 come from?",
+   "back": "The descending thoracic aorta.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "Where do the right 5th to 11th posterior intercostal veins drain?",
+   "back": "Into the azygos vein.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "Which intercostal nerves are typical?",
+   "back": "T3 to T6.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "What is the T12 anterior ramus called?",
+   "back": "The subcostal nerve.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "Intercostal nerves are the anterior rami of which spinal nerves?",
+   "back": "T1 to T11.",
+   "tags": [
+    "intercostal"
+   ]
+  },
+  {
+   "front": "What does the larynx connect?",
+   "back": "The laryngopharynx above to the trachea below.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What vertebral levels does the larynx span?",
+   "back": "C3 (root of tongue) to C6 (lower border of cricoid).",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Name the single laryngeal cartilages.",
+   "back": "Thyroid, cricoid and epiglottis.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Name the paired laryngeal cartilages.",
+   "back": "Arytenoid, corniculate and cuneiform.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What forms the Adam's apple?",
+   "back": "The laryngeal prominence, where the two thyroid laminae meet.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What connects the thyroid cartilage to the hyoid bone?",
+   "back": "The thyrohyoid membrane.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What joins the inferior horn of the thyroid cartilage to the cricoid?",
+   "back": "The cricothyroid joint (synovial).",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which laryngeal cartilage is a complete ring?",
+   "back": "The cricoid, at C6.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What attaches the cricoid to the first tracheal ring?",
+   "back": "The cricotracheal ligament.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What is the shape of the arytenoid cartilage?",
+   "back": "Small and pyramidal, at the back of the larynx.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What does the vocal process of the arytenoid attach to?",
+   "back": "The vocal ligament.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What does the muscular process of the arytenoid attach to?",
+   "back": "The cricoarytenoid muscles.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which cartilage is held by ligaments to both the hyoid bone and the thyroid cartilage?",
+   "back": "The epiglottis.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What forms the vestibular ligament (false cord)?",
+   "back": "The lower free edge of the quadrangular membrane.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What forms the aryepiglottic fold?",
+   "back": "The upper free edge of the quadrangular membrane.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What forms the vocal ligament (true cord)?",
+   "back": "The upper free edge of the cricothyroid (cricovocal) membrane.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What bounds the laryngeal inlet?",
+   "back": "Epiglottis in front, aryepiglottic folds at the sides, arytenoids and interarytenoid fold behind.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Name the three parts of the laryngeal cavity.",
+   "back": "Vestibule (supraglottic), ventricle (middle), infraglottic part.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What is the narrowest part of the laryngeal cavity?",
+   "back": "The rima glottidis, between the vocal folds.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which intrinsic muscle opens the glottis?",
+   "back": "Posterior cricoarytenoid (the only abductor).",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which intrinsic muscles close the glottis?",
+   "back": "Lateral cricoarytenoid and transverse arytenoid.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which muscle tenses the vocal cords?",
+   "back": "Cricothyroid.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which muscle relaxes and shortens the vocal cords?",
+   "back": "Thyroarytenoid (vocalis).",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which muscles close the laryngeal inlet?",
+   "back": "Oblique and transverse arytenoids, and aryepiglottic.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which muscle opens the laryngeal inlet?",
+   "back": "The thyroepiglottic part of thyroarytenoid.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What are the laryngeal elevator muscles?",
+   "back": "Suprahyoids (digastric, stylohyoid, mylohyoid, geniohyoid) and longitudinal pharyngeal muscles.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "What are the laryngeal depressors?",
+   "back": "Infrahyoids: sternohyoid, sternothyroid, omohyoid.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which artery supplies the upper larynx?",
+   "back": "Superior laryngeal artery (from the superior thyroid artery).",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which artery supplies the lower larynx?",
+   "back": "Inferior laryngeal artery (from the inferior thyroid artery).",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Where does lymph from the vocal cords and upper larynx drain?",
+   "back": "To the upper deep cervical nodes.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which nerve gives sensation above the vocal cords?",
+   "back": "The internal laryngeal nerve (from the superior laryngeal nerve, a vagus branch).",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which nerve gives sensation below the vocal cords?",
+   "back": "The recurrent laryngeal nerve.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which nerve supplies all intrinsic laryngeal muscles except one?",
+   "back": "The recurrent laryngeal nerve.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which intrinsic muscle is not supplied by the recurrent laryngeal nerve?",
+   "back": "Cricothyroid, supplied by the external laryngeal nerve.",
+   "tags": [
+    "larynx"
+   ]
+  },
+  {
+   "front": "Which cranial nerve supplies the larynx?",
+   "back": "The vagus (X).",
+   "tags": [
+    "larynx"
+   ]
+  }
+ ]
+}
