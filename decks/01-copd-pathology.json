@@ -1,0 +1,162 @@
+{
+ "title": "COPD Pathology (Lab 1)",
+ "lang": "en",
+ "subject": "Pathology",
+ "source": "Respiratory module, pathology lab 1 (own wording)",
+ "cards": [
+  {
+   "front": "How is emphysema defined?",
+   "back": "Permanent enlargement of the airspaces beyond the terminal bronchiole, with destruction of their walls.",
+   "tags": [
+    "emphysema"
+   ]
+  },
+  {
+   "front": "Which type of emphysema is most linked to smoking and COPD?",
+   "back": "Centriacinar (centrilobular, proximal acinar).",
+   "tags": [
+    "emphysema"
+   ]
+  },
+  {
+   "front": "Which part of the acinus is damaged in centriacinar emphysema?",
+   "back": "The respiratory bronchioles and the lung tissue right around them.",
+   "tags": [
+    "emphysema"
+   ]
+  },
+  {
+   "front": "Which part of the acinus is involved in panacinar emphysema?",
+   "back": "The whole acinus.",
+   "tags": [
+    "emphysema"
+   ]
+  },
+  {
+   "front": "Where does paraseptal (distal acinar) emphysema occur?",
+   "back": "In the distal acinus, next to the pleura (subpleural area).",
+   "tags": [
+    "emphysema"
+   ]
+  },
+  {
+   "front": "What is the key microscopic change in emphysema?",
+   "back": "Abnormally large alveoli with destroyed alveolar walls.",
+   "tags": [
+    "emphysema"
+   ]
+  },
+  {
+   "front": "Which pigment and tissue change often accompany emphysema on microscopy?",
+   "back": "Anthracotic (carbon) pigment and mild fibrosis.",
+   "tags": [
+    "emphysema"
+   ]
+  },
+  {
+   "front": "What is the clinical definition of chronic bronchitis?",
+   "back": "Daily cough with mucus production for at least 3 months a year over 2 consecutive years.",
+   "tags": [
+    "chronic-bronchitis"
+   ]
+  },
+  {
+   "front": "Chronic bronchitis belongs to which disease group?",
+   "back": "Chronic obstructive pulmonary disease (COPD).",
+   "tags": [
+    "chronic-bronchitis"
+   ]
+  },
+  {
+   "front": "Which two changes cause mucus hypersecretion in chronic bronchitis?",
+   "back": "Enlarged submucosal glands and goblet cell hyperplasia.",
+   "tags": [
+    "chronic-bronchitis"
+   ]
+  },
+  {
+   "front": "What is the Reid index?",
+   "back": "The ratio of bronchial gland thickness to the thickness of the bronchial wall.",
+   "tags": [
+    "chronic-bronchitis"
+   ]
+  },
+  {
+   "front": "What Reid index value is seen in chronic bronchitis?",
+   "back": "Above 0.5.",
+   "tags": [
+    "chronic-bronchitis"
+   ]
+  },
+  {
+   "front": "Which inflammatory cells dominate in chronic bronchitis?",
+   "back": "Lymphocytes, with only mild chronic inflammation.",
+   "tags": [
+    "chronic-bronchitis"
+   ]
+  },
+  {
+   "front": "What is bronchiectasis?",
+   "back": "Permanent widening of the bronchi with wall thickening and scarring, so mucus cannot be cleared.",
+   "tags": [
+    "bronchiectasis"
+   ]
+  },
+  {
+   "front": "What fills the dilated bronchi in bronchiectasis?",
+   "back": "Mucopurulent exudate or necrotic debris.",
+   "tags": [
+    "bronchiectasis"
+   ]
+  },
+  {
+   "front": "What happens to the bronchial and bronchiolar walls in bronchiectasis?",
+   "back": "They develop fibrosis, with acute and chronic inflammation, ulceration and necrosis.",
+   "tags": [
+    "bronchiectasis"
+   ]
+  },
+  {
+   "front": "What happens to the airway mucus in asthma?",
+   "back": "Mucus plugs block the bronchi and bronchioles, mixed with eosinophils and epithelial cells.",
+   "tags": [
+    "asthma"
+   ]
+  },
+  {
+   "front": "How does the basement membrane change in asthma?",
+   "back": "It becomes thickened, with subbasement fibrosis from type I and III collagen.",
+   "tags": [
+    "asthma"
+   ]
+  },
+  {
+   "front": "Which cells infiltrate the bronchial wall in asthma?",
+   "back": "Eosinophils.",
+   "tags": [
+    "asthma"
+   ]
+  },
+  {
+   "front": "Which changes thicken the airway wall in asthma?",
+   "back": "Edema, smooth muscle hypertrophy and hyperplasia, and increased vascularity.",
+   "tags": [
+    "asthma"
+   ]
+  },
+  {
+   "front": "What are Curschmann spirals?",
+   "back": "Spiral-shaped mucus plugs from small bronchioles, seen in sputum or lavage fluid.",
+   "tags": [
+    "asthma"
+   ]
+  },
+  {
+   "front": "Curschmann spirals suggest which kind of lesion?",
+   "back": "Chronic lesions that produce excess mucus, as in asthma.",
+   "tags": [
+    "asthma"
+   ]
+  }
+ ]
+}
