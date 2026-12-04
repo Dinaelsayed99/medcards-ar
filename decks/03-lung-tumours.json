@@ -1,0 +1,127 @@
+{
+ "title": "Lung Tumours (Lab 3)",
+ "lang": "en",
+ "subject": "Pathology",
+ "source": "Respiratory module, pathology lab 3 (own wording)",
+ "cards": [
+  {
+   "front": "What is a pulmonary hamartoma?",
+   "back": "A tumour-like mass made of a disorganised mix of normal local tissues.",
+   "tags": [
+    "hamartoma"
+   ]
+  },
+  {
+   "front": "Is a hamartoma cancerous?",
+   "back": "No. The name is a misnomer.",
+   "tags": [
+    "hamartoma"
+   ]
+  },
+  {
+   "front": "What is the gross appearance of a lung hamartoma?",
+   "back": "A well-circumscribed, firm lesion with mucoid and cartilaginous areas.",
+   "tags": [
+    "hamartoma"
+   ]
+  },
+  {
+   "front": "Which tissues are seen microscopically in a hamartoma?",
+   "back": "Mature cartilage, mature fat, and entrapped respiratory epithelium.",
+   "tags": [
+    "hamartoma"
+   ]
+  },
+  {
+   "front": "What are the two broad groups of lung carcinoma?",
+   "back": "Small cell carcinoma and non-small cell carcinoma.",
+   "tags": [
+    "carcinoma"
+   ]
+  },
+  {
+   "front": "How does small cell carcinoma behave?",
+   "back": "It grows fast and has usually spread widely by the time of diagnosis.",
+   "tags": [
+    "carcinoma"
+   ]
+  },
+  {
+   "front": "How does small cell carcinoma respond to treatment?",
+   "back": "It responds well to chemotherapy and radiotherapy.",
+   "tags": [
+    "carcinoma"
+   ]
+  },
+  {
+   "front": "Which are the commonest non-small cell lung carcinomas?",
+   "back": "Squamous cell carcinoma and adenocarcinoma.",
+   "tags": [
+    "carcinoma"
+   ]
+  },
+  {
+   "front": "Is non-small cell carcinoma faster or slower growing than small cell?",
+   "back": "Slower, and usually at a lower stage at diagnosis.",
+   "tags": [
+    "carcinoma"
+   ]
+  },
+  {
+   "front": "How is adenocarcinoma defined?",
+   "back": "A malignant epithelial tumour with glandular differentiation and mucin production.",
+   "tags": [
+    "adenocarcinoma"
+   ]
+  },
+  {
+   "front": "Name the architectural patterns of lung adenocarcinoma.",
+   "back": "Lepidic, acinar, papillary, micropapillary, and solid with mucin.",
+   "tags": [
+    "adenocarcinoma"
+   ]
+  },
+  {
+   "front": "How is squamous cell carcinoma defined?",
+   "back": "A malignant epithelial tumour with keratinization and/or intercellular bridges.",
+   "tags": [
+    "squamous"
+   ]
+  },
+  {
+   "front": "Which microscopic structure is typical of squamous cell carcinoma?",
+   "back": "Keratin pearls.",
+   "tags": [
+    "squamous"
+   ]
+  },
+  {
+   "front": "Which risk factor is strongly tied to small cell carcinoma?",
+   "back": "Cigarette smoking.",
+   "tags": [
+    "small-cell"
+   ]
+  },
+  {
+   "front": "What do small cell carcinoma cells look like?",
+   "back": "Small, deeply basophilic cells with scant cytoplasm, ill-defined borders, finely granular chromatin and inconspicuous nucleoli.",
+   "tags": [
+    "small-cell"
+   ]
+  },
+  {
+   "front": "Which feature is common in small cell carcinoma tissue?",
+   "back": "Necrosis.",
+   "tags": [
+    "small-cell"
+   ]
+  },
+  {
+   "front": "What is the gross picture of metastatic deposits in the lung?",
+   "back": "Several rounded, pale nodules of varying size scattered throughout the lung.",
+   "tags": [
+    "metastasis"
+   ]
+  }
+ ]
+}
