@@ -1,0 +1,141 @@
+{
+ "title": "Pulmonary Function Tests: Volumes and Capacities",
+ "lang": "en",
+ "subject": "Physiology",
+ "source": "Respiratory module, pulmonary function lab (own wording)",
+ "cards": [
+  {
+   "front": "What is tidal volume?",
+   "back": "The air moved in or out in one normal breath, about 500 mL.",
+   "tags": [
+    "volumes"
+   ]
+  },
+  {
+   "front": "What is inspiratory reserve volume?",
+   "back": "The maximum extra air inspired after a normal inspiration, about 3000 mL.",
+   "tags": [
+    "volumes"
+   ]
+  },
+  {
+   "front": "What is expiratory reserve volume?",
+   "back": "The maximum extra air expelled after a normal expiration, about 1000 mL.",
+   "tags": [
+    "volumes"
+   ]
+  },
+  {
+   "front": "What is residual volume?",
+   "back": "The air left in the lungs after maximal expiration, about 1200 mL.",
+   "tags": [
+    "volumes"
+   ]
+  },
+  {
+   "front": "What is total lung capacity?",
+   "back": "The lung volume at the end of maximal inspiration: IRV + TV + ERV + RV, about 5700 mL.",
+   "tags": [
+    "capacities"
+   ]
+  },
+  {
+   "front": "What is inspiratory capacity?",
+   "back": "The maximal air inspired after a normal expiration: TV + IRV, about 3500 mL.",
+   "tags": [
+    "capacities"
+   ]
+  },
+  {
+   "front": "What is functional residual capacity?",
+   "back": "The air left after a normal expiration: ERV + RV, about 2200 mL.",
+   "tags": [
+    "capacities"
+   ]
+  },
+  {
+   "front": "What is vital capacity?",
+   "back": "The maximal air expelled after a maximal inspiration: IRV + TV + ERV, about 4500 mL.",
+   "tags": [
+    "capacities"
+   ]
+  },
+  {
+   "front": "What is spirometry?",
+   "back": "Recording air movement in and out of the lungs with a spirometer.",
+   "tags": [
+    "spirometry"
+   ]
+  },
+  {
+   "front": "What is a spirogram?",
+   "back": "A graph of lung volume changes during breathing.",
+   "tags": [
+    "spirometry"
+   ]
+  },
+  {
+   "front": "Which volume cannot be measured by spirometry?",
+   "back": "Residual volume (and so FRC and TLC).",
+   "tags": [
+    "spirometry"
+   ]
+  },
+  {
+   "front": "What three results are read from the FVC test?",
+   "back": "FVC, FEV1 and the FEV1/FVC ratio.",
+   "tags": [
+    "spirometry"
+   ]
+  },
+  {
+   "front": "What is FEV1?",
+   "back": "The volume exhaled in the first second of forced expiration.",
+   "tags": [
+    "spirometry"
+   ]
+  },
+  {
+   "front": "What do FEV1 values assess?",
+   "back": "Airway obstruction or restriction.",
+   "tags": [
+    "spirometry"
+   ]
+  },
+  {
+   "front": "How does the FVC manoeuvre go?",
+   "back": "Maximal inspiration to TLC, then forced, full expiration until nothing more can be expelled.",
+   "tags": [
+    "spirometry"
+   ]
+  },
+  {
+   "front": "Why is the FVC test repeated three times?",
+   "back": "It depends on patient effort, so the best result is recorded.",
+   "tags": [
+    "spirometry"
+   ]
+  },
+  {
+   "front": "What is the normal range of percent predicted?",
+   "back": "80 to 120% of predicted.",
+   "tags": [
+    "spirometry"
+   ]
+  },
+  {
+   "front": "Which two curves does a spirometer display?",
+   "back": "Volume-time and flow-volume (loop).",
+   "tags": [
+    "spirometry"
+   ]
+  },
+  {
+   "front": "What patient data is entered before spirometry?",
+   "back": "Age, sex, height, weight, race and temperature, to get predicted values.",
+   "tags": [
+    "spirometry"
+   ]
+  }
+ ]
+}
