@@ -1,9 +1,8 @@
 {
-  "id": "your-topic",
-  "title": "عنوان الدك",
-  "lang": "ar",
-  "source": "own notes",
+  "title": "اسم الدك هنا",
+  "source": "ملاحظاتي",
   "cards": [
-    { "front": "السؤال", "back": "الإجابة", "tags": ["topic"] }
+    { "front": "السؤال الأول", "back": "الإجابة الأولى" },
+    { "front": "السؤال التاني", "back": "الإجابة التانية" }
   ]
 }
