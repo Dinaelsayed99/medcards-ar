@@ -1,0 +1,18 @@
+{
+  "id": "respiratory-basics",
+  "title": "أساسيات الجهاز التنفسي",
+  "lang": "ar",
+  "source": "standard physiology; own notes",
+  "cards": [
+    { "front": "ما هو الـ Tidal volume في الشخص البالغ الطبيعي تقريبا؟", "back": "حوالي 500 مل (6-8 مل/كجم من الوزن المثالي).", "tags": ["physiology", "lung-volumes"] },
+    { "front": "ما هو الـ Functional residual capacity (FRC)؟", "back": "الحجم المتبقي في الرئة بعد زفير هادئ عادي = ERV + RV.", "tags": ["physiology", "lung-volumes"] },
+    { "front": "هل يمكن قياس الـ Residual volume بالـ spirometry؟", "back": "لا. يحتاج helium dilution أو body plethysmography.", "tags": ["physiology", "lung-volumes"] },
+    { "front": "ما الذي يميز الـ Obstructive lung disease في الـ spirometry؟", "back": "انخفاض نسبة FEV1/FVC (أقل من 0.7) مع بقاء FVC طبيعيا أو منخفضا قليلا.", "tags": ["pathology", "spirometry"] },
+    { "front": "ما الذي يميز الـ Restrictive lung disease في الـ spirometry؟", "back": "انخفاض FVC مع نسبة FEV1/FVC طبيعية أو مرتفعة.", "tags": ["pathology", "spirometry"] },
+    { "front": "أي نوع من الخلايا يفرز الـ Surfactant؟", "back": "Type II pneumocytes، ويقلل الـ surface tension في الحويصلات.", "tags": ["histology", "alveoli"] },
+    { "front": "ما هو المكون الأساسي النشط في الـ Surfactant؟", "back": "Dipalmitoylphosphatidylcholine (DPPC).", "tags": ["histology", "alveoli"] },
+    { "front": "كم عدد فصوص الرئة اليمنى واليسرى؟", "back": "اليمنى 3 فصوص (علوي، أوسط، سفلي)، اليسرى فصان (علوي، سفلي) وبها lingula.", "tags": ["anatomy", "lungs"] },
+    { "front": "أي قصبة هوائية رئيسية أكثر عرضة لدخول جسم غريب؟ ولماذا؟", "back": "اليمنى، لأنها أقصر وأعرض وأكثر رأسية.", "tags": ["anatomy", "bronchi"] },
+    { "front": "أي عصب يغذي الحجاب الحاجز حركيا؟ وما جذوره؟", "back": "العصب الحجابي Phrenic nerve، من C3, C4, C5.", "tags": ["anatomy", "diaphragm"] }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "your-topic",
+  "title": "عنوان الدك",
+  "lang": "ar",
+  "source": "own notes",
+  "cards": [
+    { "front": "السؤال", "back": "الإجابة", "tags": ["topic"] }
+  ]
+}
