@@ -1,0 +1,337 @@
+{
+ "title": "Bronchial Asthma: Pharmacology",
+ "lang": "en",
+ "subject": "Pharmacology",
+ "source": "Respiratory module, bronchial asthma lecture (own wording)",
+ "cards": [
+  {
+   "front": "How is asthma defined?",
+   "back": "A chronic inflammatory airway disease with reversible, recurrent episodes of bronchoconstriction.",
+   "tags": [
+    "definition"
+   ]
+  },
+  {
+   "front": "Which symptoms define an asthma episode?",
+   "back": "Breathlessness, cough, chest tightness and wheeze.",
+   "tags": [
+    "definition"
+   ]
+  },
+  {
+   "front": "Asthma severity reflects what?",
+   "back": "The amount of treatment needed to keep asthma controlled.",
+   "tags": [
+    "control"
+   ]
+  },
+  {
+   "front": "Asthma control reflects what?",
+   "back": "How well the current treatment is working.",
+   "tags": [
+    "control"
+   ]
+  },
+  {
+   "front": "How many features mark uncontrolled asthma (GINA)?",
+   "back": "Three or more of the four control criteria.",
+   "tags": [
+    "control"
+   ]
+  },
+  {
+   "front": "Name the four control criteria asked about over the past 4 weeks.",
+   "back": "Daytime symptoms, night waking, reliever use, and activity limitation.",
+   "tags": [
+    "control"
+   ]
+  },
+  {
+   "front": "What reliever use frequency counts as a control failure?",
+   "back": "More than 2 times per week.",
+   "tags": [
+    "control"
+   ]
+  },
+  {
+   "front": "Which lifestyle factors should asthma patients stop?",
+   "back": "Smoking, second-hand smoke and vaping.",
+   "tags": [
+    "non-drug"
+   ]
+  },
+  {
+   "front": "Which drugs can worsen asthma and should be avoided?",
+   "back": "Aspirin, other NSAIDs, and oral or eye-drop beta blockers.",
+   "tags": [
+    "non-drug"
+   ]
+  },
+  {
+   "front": "What is advised before exercise in asthma?",
+   "back": "A low dose of ICS-formoterol.",
+   "tags": [
+    "non-drug"
+   ]
+  },
+  {
+   "front": "What are the three categories of asthma drugs?",
+   "back": "Controllers, relievers and add-on therapies.",
+   "tags": [
+    "classes"
+   ]
+  },
+  {
+   "front": "What does MART stand for?",
+   "back": "Maintenance and reliever therapy: one ICS-formoterol inhaler used daily and as needed.",
+   "tags": [
+    "classes"
+   ]
+  },
+  {
+   "front": "What does an anti-inflammatory reliever (AIR) contain?",
+   "back": "A low-dose ICS plus a fast-acting bronchodilator.",
+   "tags": [
+    "classes"
+   ]
+  },
+  {
+   "front": "Name the preferred reliever in GINA Track 1.",
+   "back": "As-needed low-dose ICS-formoterol.",
+   "tags": [
+    "relievers"
+   ]
+  },
+  {
+   "front": "Why is the Track 1 reliever better than SABA alone?",
+   "back": "It lowers the risk of exacerbations.",
+   "tags": [
+    "relievers"
+   ]
+  },
+  {
+   "front": "What is the reliever in GINA Track 2?",
+   "back": "As-needed low-dose ICS-SABA, or SABA alone if that is not available.",
+   "tags": [
+    "relievers"
+   ]
+  },
+  {
+   "front": "Give a SABA example.",
+   "back": "Salbutamol.",
+   "tags": [
+    "relievers"
+   ]
+  },
+  {
+   "front": "Give an inhaled muscarinic antagonist example.",
+   "back": "Ipratropium.",
+   "tags": [
+    "relievers"
+   ]
+  },
+  {
+   "front": "Give a methylxanthine example.",
+   "back": "Aminophylline.",
+   "tags": [
+    "relievers"
+   ]
+  },
+  {
+   "front": "Name a low-dose ICS example.",
+   "back": "Beclomethasone, budesonide or fluticasone.",
+   "tags": [
+    "relievers"
+   ]
+  },
+  {
+   "front": "What is step 1 treatment for intermittent asthma (Track 1)?",
+   "back": "As-needed low-dose ICS-formoterol.",
+   "tags": [
+    "steps"
+   ]
+  },
+  {
+   "front": "What is step 3 treatment in Track 1?",
+   "back": "Low-dose maintenance ICS-formoterol plus as-needed ICS-formoterol (MART).",
+   "tags": [
+    "steps"
+   ]
+  },
+  {
+   "front": "What is step 4 treatment in Track 1?",
+   "back": "Medium-dose maintenance ICS-formoterol plus as-needed ICS-formoterol (MART).",
+   "tags": [
+    "steps"
+   ]
+  },
+  {
+   "front": "Name the add-on options considered at step 5.",
+   "back": "LAMA, anti-IgE, anti-IL5/5R, anti-IL4R and anti-TSLP.",
+   "tags": [
+    "steps"
+   ]
+  },
+  {
+   "front": "What is status asthmaticus?",
+   "back": "An acute asthma exacerbation that does not respond to initial bronchodilator treatment.",
+   "tags": [
+    "acute"
+   ]
+  },
+  {
+   "front": "List the first supportive steps in acute severe asthma.",
+   "back": "Admit to hospital, oxygen, fluids and electrolyte correction, with intubation and suction if needed.",
+   "tags": [
+    "acute"
+   ]
+  },
+  {
+   "front": "Which two drugs start drug treatment in acute severe asthma?",
+   "back": "High-dose nebulized ICS-formoterol plus IV hydrocortisone.",
+   "tags": [
+    "acute"
+   ]
+  },
+  {
+   "front": "Which drug is next if response is poor to the first drugs and salbutamol or ipratropium?",
+   "back": "Low-dose slow IV aminophylline.",
+   "tags": [
+    "acute"
+   ]
+  },
+  {
+   "front": "What is given after aminophylline fails?",
+   "back": "IV magnesium sulfate.",
+   "tags": [
+    "acute"
+   ]
+  },
+  {
+   "front": "What is the last step if acute severe asthma still fails to respond?",
+   "back": "ICU with artificial ventilation.",
+   "tags": [
+    "acute"
+   ]
+  },
+  {
+   "front": "Which airway receptor does propranolol block that opposes asthma drugs?",
+   "back": "The beta-2 adrenoceptor.",
+   "tags": [
+    "interactions"
+   ]
+  },
+  {
+   "front": "Which component of a budesonide-formoterol inhaler is antagonized by propranolol?",
+   "back": "Formoterol.",
+   "tags": [
+    "interactions"
+   ]
+  },
+  {
+   "front": "Which beta blockers should asthma patients avoid?",
+   "back": "Non-selective ones, such as propranolol and timolol.",
+   "tags": [
+    "interactions"
+   ]
+  },
+  {
+   "front": "Which beta blockers are safer in asthma if needed?",
+   "back": "Cardioselective ones, such as metoprolol or bisoprolol.",
+   "tags": [
+    "interactions"
+   ]
+  },
+  {
+   "front": "Which enzyme do NSAIDs like diclofenac inhibit to trigger asthma attacks?",
+   "back": "Cyclooxygenase (COX).",
+   "tags": [
+    "interactions"
+   ]
+  },
+  {
+   "front": "Which mediators cause bronchoconstriction in NSAID-triggered asthma?",
+   "back": "Cysteinyl leukotrienes (LTC4, LTD4, LTE4).",
+   "tags": [
+    "interactions"
+   ]
+  },
+  {
+   "front": "Name a leukotriene modifier used in asthma.",
+   "back": "Montelukast, zafirlukast or zileuton.",
+   "tags": [
+    "interactions"
+   ]
+  },
+  {
+   "front": "Why is ciclesonide less likely to cause oral thrush?",
+   "back": "It is a prodrug activated in the lungs by esterases.",
+   "tags": [
+    "side-effects"
+   ]
+  },
+  {
+   "front": "What is the reliever for children aged 5 or under?",
+   "back": "As-needed SABA, because ICS-formoterol is not effective at that age.",
+   "tags": [
+    "children"
+   ]
+  },
+  {
+   "front": "What does a spacer add to a metered-dose inhaler?",
+   "back": "It removes the need to time press and breath, and reduces throat deposition and thrush.",
+   "tags": [
+    "devices"
+   ]
+  },
+  {
+   "front": "Which inhaler device suits infants and unconscious patients?",
+   "back": "A spacer with a face mask.",
+   "tags": [
+    "devices"
+   ]
+  },
+  {
+   "front": "What inhalation is needed for a dry powder inhaler?",
+   "back": "A fast, forceful breath.",
+   "tags": [
+    "devices"
+   ]
+  },
+  {
+   "front": "Why are dry powder inhalers poor in acute attacks?",
+   "back": "The patient may not generate enough inspiratory flow.",
+   "tags": [
+    "devices"
+   ]
+  },
+  {
+   "front": "What is the main problem with a pMDI used badly?",
+   "back": "Most of the drug lands in the mouth and throat.",
+   "tags": [
+    "devices"
+   ]
+  },
+  {
+   "front": "How does a soft mist inhaler work?",
+   "back": "A spring-loaded mechanism makes a slow, long-lasting mist, so little inspiratory effort is needed.",
+   "tags": [
+    "devices"
+   ]
+  },
+  {
+   "front": "How long does a nebulizer session take?",
+   "back": "About 5 to 10 minutes.",
+   "tags": [
+    "devices"
+   ]
+  },
+  {
+   "front": "When are nebulizers most useful?",
+   "back": "Severe attacks, emergencies, young children, and patients who cannot use other devices.",
+   "tags": [
+    "devices"
+   ]
+  }
+ ]
+}
