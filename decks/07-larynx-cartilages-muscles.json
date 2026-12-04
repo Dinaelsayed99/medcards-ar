@@ -1,0 +1,162 @@
+{
+ "title": "Larynx: Cartilages, Membranes, Muscles, Nerves",
+ "lang": "en",
+ "subject": "Anatomy",
+ "source": "Respiratory module, larynx slides (own wording)",
+ "cards": [
+  {
+   "front": "How many cartilages make up the larynx?",
+   "back": "Nine in total: 3 single cartilages plus 3 paired types (6 individual cartilages).",
+   "tags": [
+    "cartilages"
+   ]
+  },
+  {
+   "front": "Which laryngeal cartilages are single?",
+   "back": "Thyroid, cricoid and epiglottis.",
+   "tags": [
+    "cartilages"
+   ]
+  },
+  {
+   "front": "Which laryngeal cartilages are paired?",
+   "back": "Arytenoid, corniculate and cuneiform.",
+   "tags": [
+    "cartilages"
+   ]
+  },
+  {
+   "front": "Where do the cricoid facets articulate?",
+   "back": "Lateral facets with the thyroid inferior horns; upper border with the arytenoid bases.",
+   "tags": [
+    "cartilages"
+   ]
+  },
+  {
+   "front": "Which cartilage rests on top of the arytenoid apex?",
+   "back": "The corniculate cartilage.",
+   "tags": [
+    "cartilages"
+   ]
+  },
+  {
+   "front": "Where is the cuneiform cartilage placed?",
+   "back": "In the aryepiglottic fold, supporting it.",
+   "tags": [
+    "cartilages"
+   ]
+  },
+  {
+   "front": "Name the extrinsic laryngeal ligaments and membranes.",
+   "back": "Thyrohyoid membrane, cricotracheal ligament, hyo-epiglottic and thyro-epiglottic ligaments.",
+   "tags": [
+    "membranes"
+   ]
+  },
+  {
+   "front": "Name the intrinsic laryngeal membranes.",
+   "back": "Cricothyroid membrane and quadrangular membrane.",
+   "tags": [
+    "membranes"
+   ]
+  },
+  {
+   "front": "What passes through the lateral part of the thyrohyoid membrane?",
+   "back": "The internal laryngeal nerve and superior laryngeal vessels.",
+   "tags": [
+    "membranes"
+   ]
+  },
+  {
+   "front": "Which part of the cricothyroid membrane is the thickened midline part?",
+   "back": "The median cricothyroid ligament.",
+   "tags": [
+    "membranes"
+   ]
+  },
+  {
+   "front": "What are the two groups of extrinsic laryngeal muscles?",
+   "back": "Elevators and depressors.",
+   "tags": [
+    "muscles"
+   ]
+  },
+  {
+   "front": "What are the two functional groups of intrinsic laryngeal muscles?",
+   "back": "Those controlling the laryngeal inlet and those controlling the vocal cords.",
+   "tags": [
+    "muscles"
+   ]
+  },
+  {
+   "front": "Name the six intrinsic muscles of the larynx.",
+   "back": "Cricothyroid, posterior and lateral cricoarytenoid, transverse and oblique arytenoid, thyroarytenoid.",
+   "tags": [
+    "muscles"
+   ]
+  },
+  {
+   "front": "Which muscle abducts the vocal cords?",
+   "back": "Posterior cricoarytenoid.",
+   "tags": [
+    "muscles"
+   ]
+  },
+  {
+   "front": "Which two muscles adduct the vocal cords?",
+   "back": "Lateral cricoarytenoid and transverse arytenoid.",
+   "tags": [
+    "muscles"
+   ]
+  },
+  {
+   "front": "How does the cricothyroid tense the vocal cords?",
+   "back": "It tilts the thyroid forward and down, lengthening the vocal ligaments.",
+   "tags": [
+    "muscles"
+   ]
+  },
+  {
+   "front": "How does the thyroarytenoid relax the vocal cords?",
+   "back": "It pulls the arytenoid forward, shortening them.",
+   "tags": [
+    "muscles"
+   ]
+  },
+  {
+   "front": "Which nerve supplies the cricothyroid muscle?",
+   "back": "The external laryngeal nerve.",
+   "tags": [
+    "nerves"
+   ]
+  },
+  {
+   "front": "What supplies the other intrinsic muscles?",
+   "back": "The recurrent laryngeal nerve.",
+   "tags": [
+    "nerves"
+   ]
+  },
+  {
+   "front": "What is the mnemonic for the larynx's muscle nerve supply?",
+   "back": "Superior laryngeal nerve to cricothyroid; recurrent laryngeal nerve to all the rest.",
+   "tags": [
+    "nerves"
+   ]
+  },
+  {
+   "front": "What supplies the larynx above the vocal cords?",
+   "back": "The superior laryngeal artery.",
+   "tags": [
+    "blood"
+   ]
+  },
+  {
+   "front": "What supplies the larynx below the vocal cords?",
+   "back": "The inferior laryngeal artery.",
+   "tags": [
+    "blood"
+   ]
+  }
+ ]
+}
