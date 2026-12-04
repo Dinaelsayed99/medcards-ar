@@ -1,0 +1,225 @@
+{
+ "title": "DNA Mutations and Their Effects",
+ "lang": "en",
+ "subject": "Medical Genetics",
+ "source": "Respiratory module, DNA mutations lab (own wording)",
+ "cards": [
+  {
+   "front": "What is the central dogma?",
+   "back": "DNA to RNA to protein.",
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "front": "Which process copies DNA to mRNA?",
+   "back": "Transcription, by RNA polymerase.",
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "front": "Which process turns mRNA into protein?",
+   "back": "Translation, on the ribosome.",
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "front": "Which base pairs are formed in DNA?",
+   "back": "A with T and G with C.",
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "front": "How many hydrogen bonds do A-T and G-C pairs have?",
+   "back": "A-T has 2 and G-C has 3.",
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "front": "Which base does RNA use in place of thymine?",
+   "back": "Uracil (U).",
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "front": "How many bases make one codon?",
+   "back": "Three.",
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "front": "How many codons are there, and how many amino acids?",
+   "back": "64 codons and 20 amino acids.",
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "front": "How many codons code for amino acids?",
+   "back": "61 sense codons.",
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "front": "What is the start codon?",
+   "back": "AUG, coding for methionine.",
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "front": "What are the three stop codons?",
+   "back": "UAA, UAG and UGA.",
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "front": "Which amino acid does UGG code for?",
+   "back": "Tryptophan.",
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "front": "What is a point mutation?",
+   "back": "A single nucleotide is replaced by another.",
+   "tags": [
+    "types"
+   ]
+  },
+  {
+   "front": "What is an indel?",
+   "back": "Nucleotides inserted into or deleted from the DNA.",
+   "tags": [
+    "types"
+   ]
+  },
+  {
+   "front": "What is a silent mutation?",
+   "back": "A base change that gives the same amino acid, so the protein is unchanged.",
+   "tags": [
+    "types"
+   ]
+  },
+  {
+   "front": "What is a missense mutation?",
+   "back": "A base change that swaps one amino acid for another.",
+   "tags": [
+    "types"
+   ]
+  },
+  {
+   "front": "What is a nonsense mutation?",
+   "back": "A base change that creates a premature stop codon, giving a truncated protein.",
+   "tags": [
+    "types"
+   ]
+  },
+  {
+   "front": "What is a frameshift mutation?",
+   "back": "An insertion or deletion not a multiple of 3, which shifts the reading frame.",
+   "tags": [
+    "types"
+   ]
+  },
+  {
+   "front": "What is a non-frameshift (in-frame) indel?",
+   "back": "An insertion or deletion of a multiple of 3, which keeps the reading frame.",
+   "tags": [
+    "types"
+   ]
+  },
+  {
+   "front": "How is the protein affected by a frameshift?",
+   "back": "Every amino acid after the mutation changes.",
+   "tags": [
+    "types"
+   ]
+  },
+  {
+   "front": "How is the protein affected by an in-frame deletion of 3 bases?",
+   "back": "One amino acid is lost, and the rest stays in frame.",
+   "tags": [
+    "types"
+   ]
+  },
+  {
+   "front": "Which mutation causes sickle cell disease?",
+   "back": "A missense change, glutamic acid to valine at codon 6 of beta-globin.",
+   "tags": [
+    "clinical"
+   ]
+  },
+  {
+   "front": "Which dystrophin deletions give the milder Becker muscular dystrophy?",
+   "back": "In-frame deletions.",
+   "tags": [
+    "clinical"
+   ]
+  },
+  {
+   "front": "A DNA sequence gains three extra nucleotides. What is the mutation?",
+   "back": "An insertion of 3 nucleotides (non-frameshift).",
+   "tags": [
+    "skills"
+   ]
+  },
+  {
+   "front": "What is the mutation if 2 nucleotides are lost from a DNA sequence?",
+   "back": "A 2-base deletion, which is a frameshift.",
+   "tags": [
+    "skills"
+   ]
+  },
+  {
+   "front": "What is the mutation if one base is replaced by another?",
+   "back": "A point mutation (single nucleotide substitution).",
+   "tags": [
+    "skills"
+   ]
+  },
+  {
+   "front": "How do you tell a silent mutation on a codon chart?",
+   "back": "The changed codon still codes for the same amino acid.",
+   "tags": [
+    "skills"
+   ]
+  },
+  {
+   "front": "UGG changes to UAG. What mutation is this?",
+   "back": "A nonsense mutation, as UAG is a stop codon.",
+   "tags": [
+    "skills"
+   ]
+  },
+  {
+   "front": "AAC changes to AAU. What mutation is this?",
+   "back": "Silent, since both code for asparagine.",
+   "tags": [
+    "skills"
+   ]
+  },
+  {
+   "front": "What results from deleting one base from the reading frame?",
+   "back": "A frameshift that alters every amino acid after the deletion.",
+   "tags": [
+    "skills"
+   ]
+  },
+  {
+   "front": "Inserting 3 bases (a whole codon) gives what?",
+   "back": "A non-frameshift mutation adding one amino acid.",
+   "tags": [
+    "skills"
+   ]
+  }
+ ]
+}
