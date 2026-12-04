@@ -1,42 +1,107 @@
 // Leitner-style spaced repetition. Progress is stored in localStorage only.
 const $ = document.getElementById("app");
 const BOXES = [0, 1, 3, 7, 14, 30]; // days until next review per box
+const MASTERED_BOX = 3;
 const DAY = 86400000;
-const load = () => JSON.parse(localStorage.getItem("medcards") || "{}");
+const load = () => { try { return JSON.parse(localStorage.getItem("medcards") || "{}"); } catch { return {}; } };
 const save = s => localStorage.setItem("medcards", JSON.stringify(s));
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const nf = n => new Intl.NumberFormat("ar-EG").format(n);
+
+const ring = pct => {
+  const r = 26, c = 2 * Math.PI * r;
+  return `<div class="ring"><svg width="64" height="64" viewBox="0 0 64 64">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
+    <circle cx="32" cy="32" r="${r}" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="6"/>
+    <circle cx="32" cy="32" r="${r}" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - pct / 100)}"/>
+  </svg><b>${nf(pct)}٪</b></div>`;
+};
+
+async function getJSON(url) {
+  const r = await fetch(url, { cache: "no-cache" });
+  if (!r.ok) throw new Error(url);
+  return r.json();
+}
 
 async function home() {
-  const idx = await (await fetch("../decks/index.json")).json();
-  $.innerHTML = "<p>اختر دك للمراجعة:</p>" + idx.map(d =>
-    `<button class="deck" data-id="${esc(d.id)}">${esc(d.title)} <small>(${d.count} بطاقة)</small></button>`).join("");
-  $.querySelectorAll(".deck").forEach(b => b.onclick = () => study(b.dataset.id));
-}
-
-async function study(id) {
-  const deck = await (await fetch(`../decks/${encodeURIComponent(id)}.json`)).json();
-  const st = load();
-  const now = Date.now();
-  const due = deck.cards.map((c, i) => ({ c, key: `${id}:${i}` }))
-    .filter(x => !st[x.key] || st[x.key].due <= now);
-  next();
-  function next() {
-    if (!due.length) {
-      $.innerHTML = `<div class="card">خلصت مراجعة اليوم ✅</div><button id="h">رجوع</button>`;
-      document.getElementById("h").onclick = home; return;
-    }
-    const { c, key } = due[0];
-    $.innerHTML = `<small>${esc(deck.title)} · متبقي ${due.length}</small><div class="card">${esc(c.front)}</div><button id="s">اظهر الإجابة</button>`;
-    document.getElementById("s").onclick = () => {
-      $.innerHTML = `<div class="card">${esc(c.front)}<hr>${esc(c.back)}</div><button id="ok">عرفتها</button><button class="bad" id="no">نسيتها</button>`;
-      const grade = ok => {
-        const box = ok ? Math.min((st[key]?.box ?? 0) + 1, BOXES.length - 1) : 0;
-        st[key] = { box, due: Date.now() + BOXES[box] * DAY };
-        save(st); due.shift(); if (!ok) due.push({ c, key }); next();
-      };
-      document.getElementById("ok").onclick = () => grade(true);
-      document.getElementById("no").onclick = () => grade(false);
-    };
+  $.innerHTML = `<div class="fade"><header class="top"><div class="brand">بطاقات طب</div></header><p class="sub">اختار دك وابدأ المراجعة</p><div id="list"></div></div>`;
+  try {
+    const idx = await getJSON("../decks/index.json");
+    const st = load();
+    const decks = await Promise.all(idx.map(async d => {
+      let mastered = 0;
+      for (let i = 0; i < d.count; i++) if ((st[`${d.id}:${i}`]?.box ?? 0) >= MASTERED_BOX) mastered++;
+      return { ...d, pct: d.count ? Math.round(mastered / d.count * 100) : 0 };
+    }));
+    document.getElementById("list").innerHTML = decks.map(d => `
+      <button class="deck glass" data-id="${esc(d.id)}">
+        <div class="info"><h2>${esc(d.title)}</h2>
+          <div class="meta">${nf(d.count)} بطاقة</div>
+          ${d.subject ? `<span class="pill">${esc(d.subject)}</span>` : ""}</div>
+        ${ring(d.pct)}
+      </button>`).join("") + `<p class="hint">عايز تضيف بطاقات؟ <a href="https://github.com/Dinaelsayed99/medcards-ar/blob/main/ADD_CARDS.md">اتعلم إزاي في 5 دقايق</a></p>`;
+    document.querySelectorAll(".deck").forEach(b => b.onclick = () => study(b.dataset.id));
+  } catch {
+    document.getElementById("list").innerHTML = `<div class="glass err">مقدرتش أحمّل الدكات. جرب تحدّث الصفحة.</div>`;
   }
 }
+
+async function study(id, all = false) {
+  let deck;
+  try { deck = await getJSON(`../decks/${encodeURIComponent(id)}.json`); }
+  catch { return home(); }
+  const st = load();
+  const now = Date.now();
+  const all_ = deck.cards.map((c, i) => ({ c, key: `${id}:${i}` }));
+  const queue = all ? all_.slice() : all_.filter(x => !st[x.key] || st[x.key].due <= now);
+  const total = queue.length;
+  let known = 0, again = 0, flipped = false;
+  if (!total) return finish(true);
+  show();
+
+  function show() {
+    const { c } = queue[0];
+    const done = known;
+    $.innerHTML = `<div class="fade" style="display:flex;flex-direction:column;flex:1">
+      <div class="row"><button class="icon" id="back" aria-label="رجوع">→</button>
+        <div class="bar"><i style="width:${total ? done / total * 100 : 0}%"></i></div>
+        <div class="count">${nf(done)} / ${nf(total)}</div></div>
+      <div class="stage"><div class="card" id="card">
+        <div class="face glass front"><span class="tag">السؤال</span><div class="txt">${esc(c.front)}</div><span class="tap">اضغط لقلب البطاقة</span></div>
+        <div class="face glass back"><span class="tag">الإجابة</span><div class="txt">${esc(c.back)}</div></div>
+      </div></div>
+      <div class="actions off" id="act">
+        <button class="btn bad" id="no">راجعها</button>
+        <button class="btn good" id="ok">أعرفها</button>
+      </div></div>`;
+    flipped = false;
+    const card = document.getElementById("card"), act = document.getElementById("act");
+    card.onclick = () => { flipped = !flipped; card.classList.toggle("flip", flipped); act.classList.toggle("off", !flipped); };
+    document.getElementById("back").onclick = home;
+    document.getElementById("ok").onclick = () => grade(true);
+    document.getElementById("no").onclick = () => grade(false);
+  }
+
+  function grade(ok) {
+    const item = queue.shift();
+    const box = ok ? Math.min((st[item.key]?.box ?? 0) + 1, BOXES.length - 1) : 0;
+    st[item.key] = { box, due: Date.now() + BOXES[box] * DAY };
+    save(st);
+    if (ok) known++; else { again++; queue.push(item); }
+    queue.length ? show() : finish(false);
+  }
+
+  function finish(empty) {
+    $.innerHTML = `<div class="end glass fade">
+      <div class="big">${empty ? "✨" : "🎉"}</div>
+      <h2>${empty ? "خلصت مراجعة النهارده" : "عاش! خلصت الدك"}</h2>
+      <p class="sub">${empty ? "مفيش بطاقات مستحقة دلوقتي. ارجع بكرة." : "كل بطاقة هترجعلك في الميعاد المناسب."}</p>
+      ${empty ? "" : `<div class="stats"><div class="stat"><b>${nf(known)}</b><span>عرفتها</span></div><div class="stat"><b>${nf(again)}</b><span>رجعت راجعتها</span></div></div>`}
+      <button class="btn main" id="again">راجع الدك كله تاني</button>
+      <button class="btn ghost" id="home">الرجوع للدكات</button></div>`;
+    document.getElementById("again").onclick = () => study(id, true);
+    document.getElementById("home").onclick = home;
+  }
+}
+
 home();
