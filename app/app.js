@@ -35,7 +35,7 @@ async function home() {
     }));
     document.getElementById("list").innerHTML = decks.map(d => `
       <button class="deck glass" data-id="${esc(d.id)}">
-        <div class="info"><h2>${esc(d.title)}</h2>
+        <div class="info"><h2 dir="auto">${esc(d.title)}</h2>
           <div class="meta">${nf(d.count)} بطاقة</div>
           ${d.subject ? `<span class="pill">${esc(d.subject)}</span>` : ""}</div>
         ${ring(d.pct)}
@@ -68,8 +68,8 @@ async function study(id, all = false) {
         <div class="bar"><i style="width:${total ? done / total * 100 : 0}%"></i></div>
         <div class="count">بطاقة ${nf(pos)} من ${nf(total)}</div></div>
       <div class="stage"><div class="card" id="card">
-        <div class="face glass front"><span class="tag">السؤال</span><div class="txt">${esc(c.front)}</div><span class="tap">اضغط لقلب البطاقة</span></div>
-        <div class="face glass back"><span class="tag">الإجابة</span><div class="txt">${esc(c.back)}</div></div>
+        <div class="face glass front"><span class="tag">السؤال</span><div class="txt" dir="auto">${esc(c.front)}</div><span class="tap">اضغط لقلب البطاقة</span></div>
+        <div class="face glass back"><span class="tag">الإجابة</span><div class="txt" dir="auto">${esc(c.back)}</div></div>
       </div></div>
       <div class="actions off" id="act">
         <button class="btn bad" id="no">راجعها</button>
