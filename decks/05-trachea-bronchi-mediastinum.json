@@ -1,0 +1,400 @@
+{
+ "title": "Anatomy: Trachea, Bronchi, Mediastinum",
+ "lang": "en",
+ "subject": "Anatomy",
+ "source": "Respiratory module, anatomy of trachea, bronchi and mediastinum (own wording)",
+ "cards": [
+  {
+   "front": "What is the length of the trachea?",
+   "back": "About 10 cm.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "At what vertebral level does the trachea begin?",
+   "back": "C6, at the lower border of the cricoid cartilage.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "At what level does the trachea divide?",
+   "back": "Opposite the T4-T5 disc (sternal angle level).",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "How is the trachea split between neck and thorax?",
+   "back": "Upper third in the neck, lower two-thirds in the thorax.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "Which way does the trachea deviate slightly?",
+   "back": "To the right.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "What shape are the tracheal cartilages?",
+   "back": "Incomplete C-shaped rings, 15 to 20 of them.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "What closes the back of the tracheal rings?",
+   "back": "The trachealis muscle.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "What is the carina?",
+   "back": "The last tracheal ring, Y-shaped, at the site of bifurcation into the main bronchi.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "Which structure lies directly behind the trachea in the neck?",
+   "back": "The esophagus.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "Which gland touches the cervical trachea on both sides?",
+   "back": "The thyroid lobes (the isthmus lies in front).",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "Name the relations in the carotid sheath beside the trachea.",
+   "back": "Common carotid artery, internal jugular vein and vagus nerve.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "Which nerves lie in the groove between trachea and esophagus?",
+   "back": "The recurrent laryngeal nerves.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "Which arch is in front of the lower thoracic trachea?",
+   "back": "The aortic arch, with the brachiocephalic artery and left brachiocephalic vein.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "Which structures lie on the right of the thoracic trachea?",
+   "back": "Right vagus, azygos vein, SVC and right phrenic nerve.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "Which structures lie on the left of the thoracic trachea?",
+   "back": "Aortic arch, left common carotid, left subclavian, left vagus and left phrenic nerve.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "What supplies the upper two-thirds of the trachea?",
+   "back": "The inferior thyroid arteries.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "What supplies the lower third of the trachea?",
+   "back": "The bronchial arteries.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "What is the main venous drainage of the trachea?",
+   "back": "Inferior thyroid veins, into the brachiocephalic veins.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "What is the sensory and parasympathetic nerve supply of the trachea?",
+   "back": "The vagus, through the recurrent laryngeal nerves.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "Where does the lower trachea drain lymph?",
+   "back": "Into the tracheobronchial nodes.",
+   "tags": [
+    "trachea"
+   ]
+  },
+  {
+   "front": "At what landmark does the trachea divide into the main bronchi?",
+   "back": "The sternal angle.",
+   "tags": [
+    "bronchi"
+   ]
+  },
+  {
+   "front": "How does the right main bronchus branch?",
+   "back": "It gives the upper lobar bronchus before the hilum, then divides into middle and lower branches inside.",
+   "tags": [
+    "bronchi"
+   ]
+  },
+  {
+   "front": "How does the left main bronchus branch?",
+   "back": "It divides inside the hilum into upper and lower lobar bronchi.",
+   "tags": [
+    "bronchi"
+   ]
+  },
+  {
+   "front": "How long is the right main bronchus?",
+   "back": "About 1 inch (about 2.5 cm).",
+   "tags": [
+    "bronchi"
+   ]
+  },
+  {
+   "front": "How long is the left main bronchus?",
+   "back": "About 2 inches (about 5 cm).",
+   "tags": [
+    "bronchi"
+   ]
+  },
+  {
+   "front": "Why do foreign bodies enter the right bronchus more often?",
+   "back": "It is wider, shorter and more vertical.",
+   "tags": [
+    "bronchi"
+   ]
+  },
+  {
+   "front": "What does the left main bronchus pass under?",
+   "back": "The aortic arch, in front of the esophagus and descending aorta.",
+   "tags": [
+    "bronchi"
+   ]
+  },
+  {
+   "front": "What does the right main bronchus lie under?",
+   "back": "The azygos arch.",
+   "tags": [
+    "bronchi"
+   ]
+  },
+  {
+   "front": "What supplies a bronchopulmonary segment?",
+   "back": "A tertiary (segmental) bronchus.",
+   "tags": [
+    "bronchi"
+   ]
+  },
+  {
+   "front": "Which branches make up the conducting zone?",
+   "back": "Main, lobar and segmental bronchi, bronchioles and terminal bronchioles.",
+   "tags": [
+    "bronchi"
+   ]
+  },
+  {
+   "front": "Which branches make up the respiratory zone?",
+   "back": "Respiratory bronchioles, alveolar ducts and alveolar sacs.",
+   "tags": [
+    "bronchi"
+   ]
+  },
+  {
+   "front": "Where is the mediastinum?",
+   "back": "The median space between the two pleural cavities.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "Which plane divides the superior from the inferior mediastinum?",
+   "back": "A line from the sternal angle to the T4-T5 disc.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "How is the inferior mediastinum divided?",
+   "back": "Anterior, middle and posterior.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "What is the anterior mediastinum?",
+   "back": "The space between the sternum and the pericardium.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "What does the middle mediastinum contain?",
+   "back": "The pericardium and heart, great-vessel roots, and phrenic nerves.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "What is the posterior mediastinum?",
+   "back": "The space between the pericardium and the lower 8 thoracic vertebrae.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "What is in the anterior mediastinum?",
+   "back": "Thymus (children), sternopericardial ligaments, internal thoracic vessels branches and lymph nodes.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "List the organs in the superior mediastinum.",
+   "back": "Thymus, trachea, esophagus and thoracic duct.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "List the main contents of the posterior mediastinum.",
+   "back": "Esophagus, descending aorta, azygos and hemiazygos veins, thoracic duct, vagus and sympathetic trunks.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "Where does the esophagus begin?",
+   "back": "At the lower border of C6, continuing from the pharynx.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "Where does the esophagus end?",
+   "back": "At the cardiac opening of the stomach, after passing the diaphragm at T10.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "Where does the thoracic aorta begin and end?",
+   "back": "Begins at T4-T5 as the arch continues; ends at T12 through the aortic opening.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "How many bronchial arteries arise from the thoracic aorta?",
+   "back": "Usually one right and two left.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "Where does the thoracic duct begin?",
+   "back": "At the lower border of T12, from the cisterna chyli.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "Where does the thoracic duct end?",
+   "back": "At the junction of the left subclavian and internal jugular veins.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "At what level does the thoracic duct cross from right to left?",
+   "back": "T5.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "Where does the azygos vein begin?",
+   "back": "In the abdomen at L2, from the back of the IVC or the right subcostal and lumbar veins.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "Where does the azygos vein end?",
+   "back": "In the back of the SVC, opposite the 2nd right costal cartilage.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "Where does the hemiazygos vein end?",
+   "back": "In the azygos vein at T9 (crossing left to right).",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "Where does the accessory hemiazygos vein end?",
+   "back": "In the azygos vein at T8.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "What forms the thoracic sympathetic trunk?",
+   "back": "A chain of 11-12 ganglia on each side of the vertebral bodies.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "Which nerves come off the thoracic sympathetic trunk?",
+   "back": "The splanchnic nerves (cardiopulmonary, greater, lesser and least).",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "How does the right recurrent laryngeal nerve loop?",
+   "back": "Around the right subclavian artery.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "How does the left recurrent laryngeal nerve loop?",
+   "back": "Around the aortic arch, near the ligamentum arteriosum.",
+   "tags": [
+    "mediastinum"
+   ]
+  },
+  {
+   "front": "Which vagus forms the anterior esophageal plexus?",
+   "back": "The left vagus.",
+   "tags": [
+    "mediastinum"
+   ]
+  }
+ ]
+}
