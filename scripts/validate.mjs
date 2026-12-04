@@ -2,7 +2,7 @@ import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 const dir = new URL("../decks/", import.meta.url);
 let bad = 0;
 const index = [];
-for (const f of readdirSync(dir).filter(f => f.endsWith(".json") && !f.startsWith("_"))) {
+for (const f of readdirSync(dir).filter(f => f.endsWith(".json") && !f.startsWith("_") && f !== "index.json")) {
   const err = m => { console.error(`${f}: ${m}`); bad++; };
   let d;
   try { d = JSON.parse(readFileSync(new URL(f, dir), "utf8")); } catch (e) { err("invalid JSON"); continue; }
