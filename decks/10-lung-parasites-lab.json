@@ -1,0 +1,239 @@
+{
+ "title": "Parasitology: Parasites Found in Sputum and BAL",
+ "lang": "en",
+ "subject": "Parasitology",
+ "source": "Respiratory module, parasitology lab (own wording)",
+ "cards": [
+  {
+   "front": "When is sputum analysis done for parasites?",
+   "back": "When a pulmonary parasitic infection is suspected.",
+   "tags": [
+    "sputum"
+   ]
+  },
+  {
+   "front": "When should a sputum sample be collected?",
+   "back": "Early morning, after rinsing the mouth, as a deep-cough sample before eating or drinking.",
+   "tags": [
+    "sputum"
+   ]
+  },
+  {
+   "front": "What container is used for sputum?",
+   "back": "A sterile, wide-mouthed container.",
+   "tags": [
+    "sputum"
+   ]
+  },
+  {
+   "front": "What can be used if the cough is non-productive?",
+   "back": "Induced sputum or bronchoalveolar lavage (BAL) fluid.",
+   "tags": [
+    "sputum"
+   ]
+  },
+  {
+   "front": "What does a direct saline wet mount detect?",
+   "back": "Motile larvae and ova.",
+   "tags": [
+    "sputum"
+   ]
+  },
+  {
+   "front": "What does an iodine wet mount help show?",
+   "back": "Cysts and ova.",
+   "tags": [
+    "sputum"
+   ]
+  },
+  {
+   "front": "Which stain is used for Cryptosporidium, Isospora and Cyclospora?",
+   "back": "Ziehl-Neelsen stain.",
+   "tags": [
+    "sputum"
+   ]
+  },
+  {
+   "front": "Which stain is used for microsporidia?",
+   "back": "Modified trichrome.",
+   "tags": [
+    "sputum"
+   ]
+  },
+  {
+   "front": "What is the main use of the KOH test?",
+   "back": "Fungal diagnosis, not routine parasitology.",
+   "tags": [
+    "sputum"
+   ]
+  },
+  {
+   "front": "Which larvae can be found in sputum or BAL?",
+   "back": "Strongyloides stercoralis, Ancylostoma duodenale and Ascaris lumbricoides larvae.",
+   "tags": [
+    "sputum"
+   ]
+  },
+  {
+   "front": "Which parasite eggs can be found in sputum?",
+   "back": "Paragonimus westermani.",
+   "tags": [
+    "sputum"
+   ]
+  },
+  {
+   "front": "Which material from a ruptured lung hydatid cyst appears in sputum?",
+   "back": "Hydatid sand.",
+   "tags": [
+    "sputum"
+   ]
+  },
+  {
+   "front": "Which protozoa can be found in BAL?",
+   "back": "Acanthamoeba and Toxoplasma gondii tachyzoites.",
+   "tags": [
+    "sputum"
+   ]
+  },
+  {
+   "front": "Where does the adult female Strongyloides live?",
+   "back": "In the small intestine.",
+   "tags": [
+    "strongyloides"
+   ]
+  },
+  {
+   "front": "Is Strongyloides ovoviviparous?",
+   "back": "Yes.",
+   "tags": [
+    "strongyloides"
+   ]
+  },
+  {
+   "front": "How long is the parasitic female Strongyloides?",
+   "back": "About 2.2 mm.",
+   "tags": [
+    "strongyloides"
+   ]
+  },
+  {
+   "front": "What disease does Strongyloides stercoralis cause?",
+   "back": "Strongyloidiasis.",
+   "tags": [
+    "strongyloides"
+   ]
+  },
+  {
+   "front": "How long is the rhabditiform larva of S. stercoralis?",
+   "back": "About 250 micrometres.",
+   "tags": [
+    "strongyloides"
+   ]
+  },
+  {
+   "front": "What is the rhabditiform larva's significance?",
+   "back": "It is the diagnostic stage in stool.",
+   "tags": [
+    "strongyloides"
+   ]
+  },
+  {
+   "front": "How long is the filariform larva of S. stercoralis?",
+   "back": "About 500 to 600 micrometres.",
+   "tags": [
+    "strongyloides"
+   ]
+  },
+  {
+   "front": "What is the tail of the S. stercoralis filariform larva like?",
+   "back": "Notched, and not sheathed.",
+   "tags": [
+    "strongyloides"
+   ]
+  },
+  {
+   "front": "What is the significance of the filariform larva?",
+   "back": "It is the infective stage. It is the diagnostic stage in sputum in disseminated strongyloidiasis.",
+   "tags": [
+    "strongyloides"
+   ]
+  },
+  {
+   "front": "What is the esophagus of A. duodenale filariform larva like?",
+   "back": "Club shaped, about one-third of body length.",
+   "tags": [
+    "hookworm"
+   ]
+  },
+  {
+   "front": "What is the tail of the A. duodenale filariform larva like?",
+   "back": "Sharply pointed and sheathed.",
+   "tags": [
+    "hookworm"
+   ]
+  },
+  {
+   "front": "What is the significance of the A. duodenale filariform larva?",
+   "back": "It is the infective stage.",
+   "tags": [
+    "hookworm"
+   ]
+  },
+  {
+   "front": "What lung syndrome does Ascaris larval migration cause?",
+   "back": "Loeffler's syndrome.",
+   "tags": [
+    "ascaris"
+   ]
+  },
+  {
+   "front": "What is hydatid sand?",
+   "back": "Granular sediment in hydatid cyst fluid.",
+   "tags": [
+    "hydatid"
+   ]
+  },
+  {
+   "front": "What does hydatid sand contain?",
+   "back": "Protoscolices, hooklets and daughter cysts.",
+   "tags": [
+    "hydatid"
+   ]
+  },
+  {
+   "front": "What is Dermatophagoides?",
+   "back": "The house dust mite, an arthropod in class Arachnida.",
+   "tags": [
+    "mite"
+   ]
+  },
+  {
+   "front": "How big is a house dust mite?",
+   "back": "0.2 to 0.3 mm, invisible to the naked eye.",
+   "tags": [
+    "mite"
+   ]
+  },
+  {
+   "front": "How many pairs of legs do dust mites have?",
+   "back": "Four.",
+   "tags": [
+    "mite"
+   ]
+  },
+  {
+   "front": "Where do dust mites live?",
+   "back": "In mattresses, pillows, comforters, sofas and chairs.",
+   "tags": [
+    "mite"
+   ]
+  },
+  {
+   "front": "Which diseases are linked to dust mite allergy?",
+   "back": "Allergic rhinitis, bronchial asthma and atopic dermatitis.",
+   "tags": [
+    "mite"
+   ]
+  }
+ ]
+}
