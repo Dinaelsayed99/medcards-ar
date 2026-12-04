@@ -1,19 +1,18 @@
 {
-  "id": "respiratory-basics",
-  "title": "أساسيات الجهاز التنفسي",
-  "lang": "ar",
-  "subject": "فسيولوجيا وتشريح",
+  "title": "Respiratory System Basics",
+  "lang": "en",
+  "subject": "Physiology & Anatomy",
   "source": "standard physiology; own notes",
   "cards": [
-    { "front": "ما هو الـ Tidal volume في الشخص البالغ الطبيعي تقريبا؟", "back": "حوالي 500 مل (6-8 مل/كجم من الوزن المثالي).", "tags": ["physiology", "lung-volumes"] },
-    { "front": "ما هو الـ Functional residual capacity (FRC)؟", "back": "الحجم المتبقي في الرئة بعد زفير هادئ عادي = ERV + RV.", "tags": ["physiology", "lung-volumes"] },
-    { "front": "هل يمكن قياس الـ Residual volume بالـ spirometry؟", "back": "لا. يحتاج helium dilution أو body plethysmography.", "tags": ["physiology", "lung-volumes"] },
-    { "front": "ما الذي يميز الـ Obstructive lung disease في الـ spirometry؟", "back": "انخفاض نسبة FEV1/FVC (أقل من 0.7) مع بقاء FVC طبيعيا أو منخفضا قليلا.", "tags": ["pathology", "spirometry"] },
-    { "front": "ما الذي يميز الـ Restrictive lung disease في الـ spirometry؟", "back": "انخفاض FVC مع نسبة FEV1/FVC طبيعية أو مرتفعة.", "tags": ["pathology", "spirometry"] },
-    { "front": "أي نوع من الخلايا يفرز الـ Surfactant؟", "back": "Type II pneumocytes، ويقلل الـ surface tension في الحويصلات.", "tags": ["histology", "alveoli"] },
-    { "front": "ما هو المكون الأساسي النشط في الـ Surfactant؟", "back": "Dipalmitoylphosphatidylcholine (DPPC).", "tags": ["histology", "alveoli"] },
-    { "front": "كم عدد فصوص الرئة اليمنى واليسرى؟", "back": "اليمنى 3 فصوص (علوي، أوسط، سفلي)، اليسرى فصان (علوي، سفلي) وبها lingula.", "tags": ["anatomy", "lungs"] },
-    { "front": "أي قصبة هوائية رئيسية أكثر عرضة لدخول جسم غريب؟ ولماذا؟", "back": "اليمنى، لأنها أقصر وأعرض وأكثر رأسية.", "tags": ["anatomy", "bronchi"] },
-    { "front": "أي عصب يغذي الحجاب الحاجز حركيا؟ وما جذوره؟", "back": "العصب الحجابي Phrenic nerve، من C3, C4, C5.", "tags": ["anatomy", "diaphragm"] }
+    { "front": "What is the tidal volume in a normal adult?", "back": "About 500 mL (6-8 mL/kg of ideal body weight).", "tags": ["physiology", "lung-volumes"] },
+    { "front": "What is the functional residual capacity (FRC)?", "back": "The volume left in the lungs after a quiet normal expiration. FRC = ERV + RV.", "tags": ["physiology", "lung-volumes"] },
+    { "front": "Can residual volume be measured with spirometry?", "back": "No. It needs helium dilution or body plethysmography.", "tags": ["physiology", "lung-volumes"] },
+    { "front": "What is the spirometry pattern of obstructive lung disease?", "back": "Reduced FEV1/FVC ratio (below 0.7), with FVC normal or only mildly reduced.", "tags": ["pathology", "spirometry"] },
+    { "front": "What is the spirometry pattern of restrictive lung disease?", "back": "Reduced FVC with a normal or increased FEV1/FVC ratio.", "tags": ["pathology", "spirometry"] },
+    { "front": "Which cells secrete surfactant?", "back": "Type II pneumocytes. Surfactant lowers surface tension in the alveoli.", "tags": ["histology", "alveoli"] },
+    { "front": "What is the main active component of surfactant?", "back": "Dipalmitoylphosphatidylcholine (DPPC).", "tags": ["histology", "alveoli"] },
+    { "front": "How many lobes does each lung have?", "back": "Right lung: 3 lobes (upper, middle, lower). Left lung: 2 lobes (upper, lower) with the lingula.", "tags": ["anatomy", "lungs"] },
+    { "front": "Which main bronchus is more likely to receive an inhaled foreign body, and why?", "back": "The right one. It is shorter, wider and more vertical.", "tags": ["anatomy", "bronchi"] },
+    { "front": "Which nerve supplies the diaphragm (motor), and what are its roots?", "back": "The phrenic nerve, from C3, C4 and C5.", "tags": ["anatomy", "diaphragm"] }
   ]
 }
