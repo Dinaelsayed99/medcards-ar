@@ -9,12 +9,12 @@ const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;",
 const nf = n => new Intl.NumberFormat("ar-EG").format(n);
 
 const ring = pct => {
-  const r = 26, c = 2 * Math.PI * r;
-  return `<div class="ring"><svg width="64" height="64" viewBox="0 0 64 64">
+  const r = 29, c = 2 * Math.PI * r;
+  return `<div class="ring"><svg width="72" height="72" viewBox="0 0 72 72">
     <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
-    <circle cx="32" cy="32" r="${r}" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="6"/>
-    <circle cx="32" cy="32" r="${r}" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - pct / 100)}"/>
-  </svg><b>${nf(pct)}٪</b></div>`;
+    <circle cx="36" cy="36" r="${r}" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="5"/>
+    <circle cx="36" cy="36" r="${r}" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - pct / 100)}"/>
+  </svg><b>${nf(pct)}<small>٪</small></b></div>`;
 };
 
 async function getJSON(url) {
@@ -55,17 +55,18 @@ async function study(id, all = false) {
   const all_ = deck.cards.map((c, i) => ({ c, key: `${id}:${i}` }));
   const queue = all ? all_.slice() : all_.filter(x => !st[x.key] || st[x.key].due <= now);
   const total = queue.length;
-  let known = 0, again = 0, flipped = false;
+  let known = 0, firstTry = 0, flipped = false;
+  const retried = new Set();
   if (!total) return finish(true);
   show();
 
   function show() {
     const { c } = queue[0];
-    const done = known;
+    const done = known, pos = Math.min(known + 1, total);
     $.innerHTML = `<div class="fade" style="display:flex;flex-direction:column;flex:1">
       <div class="row"><button class="icon" id="back" aria-label="رجوع">→</button>
         <div class="bar"><i style="width:${total ? done / total * 100 : 0}%"></i></div>
-        <div class="count">${nf(done)} / ${nf(total)}</div></div>
+        <div class="count">بطاقة ${nf(pos)} من ${nf(total)}</div></div>
       <div class="stage"><div class="card" id="card">
         <div class="face glass front"><span class="tag">السؤال</span><div class="txt">${esc(c.front)}</div><span class="tap">اضغط لقلب البطاقة</span></div>
         <div class="face glass back"><span class="tag">الإجابة</span><div class="txt">${esc(c.back)}</div></div>
@@ -87,7 +88,7 @@ async function study(id, all = false) {
     const box = ok ? Math.min((st[item.key]?.box ?? 0) + 1, BOXES.length - 1) : 0;
     st[item.key] = { box, due: Date.now() + BOXES[box] * DAY };
     save(st);
-    if (ok) known++; else { again++; queue.push(item); }
+    if (ok) { known++; if (!retried.has(item.key)) firstTry++; } else { retried.add(item.key); queue.push(item); }
     queue.length ? show() : finish(false);
   }
 
@@ -96,7 +97,7 @@ async function study(id, all = false) {
       <div class="big">${empty ? "✨" : "🎉"}</div>
       <h2>${empty ? "خلصت مراجعة النهارده" : "عاش! خلصت الدك"}</h2>
       <p class="sub">${empty ? "مفيش بطاقات مستحقة دلوقتي. ارجع بكرة." : "كل بطاقة هترجعلك في الميعاد المناسب."}</p>
-      ${empty ? "" : `<div class="stats"><div class="stat"><b>${nf(known)}</b><span>عرفتها</span></div><div class="stat"><b>${nf(again)}</b><span>رجعت راجعتها</span></div></div>`}
+      ${empty ? "" : `<div class="stats"><div class="stat"><b>${nf(total)}</b><span>راجعت</span></div><div class="stat"><b>${nf(firstTry)}</b><span>عرفتها من أول مرة</span></div><div class="stat"><b>${nf(retried.size)}</b><span>احتاجت إعادة</span></div></div>`}
       <button class="btn main" id="again">راجع الدك كله تاني</button>
       <button class="btn ghost" id="home">الرجوع للدكات</button></div>`;
     document.getElementById("again").onclick = () => study(id, true);
