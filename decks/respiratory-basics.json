@@ -2,6 +2,7 @@
   "id": "respiratory-basics",
   "title": "أساسيات الجهاز التنفسي",
   "lang": "ar",
+  "subject": "فسيولوجيا وتشريح",
   "source": "standard physiology; own notes",
   "cards": [
     { "front": "ما هو الـ Tidal volume في الشخص البالغ الطبيعي تقريبا؟", "back": "حوالي 500 مل (6-8 مل/كجم من الوزن المثالي).", "tags": ["physiology", "lung-volumes"] },
