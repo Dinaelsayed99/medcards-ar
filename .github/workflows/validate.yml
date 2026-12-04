@@ -1,5 +1,10 @@
 name: validate
-on: [push, pull_request]
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: write
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -8,3 +13,13 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - run: node scripts/validate.mjs
+      - name: Update deck list on main
+        if: github.event_name == 'push'
+        run: |
+          if ! git diff --quiet -- decks/index.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add decks/index.json
+            git commit -m "Update deck list"
+            git push
+          fi
