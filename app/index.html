@@ -39,16 +39,17 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:12p
 .deck h2{margin:0;font-size:1.2rem;font-weight:700}
 .deck .meta{color:var(--muted);font-size:.95rem;margin-top:2px}
 .pill{display:inline-block;margin-top:8px;padding:2px 12px;border-radius:99px;font-size:.85rem;color:var(--cyan);background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.25)}
-.ring{position:relative;width:64px;height:64px;flex:none}
+.ring{position:relative;width:72px;height:72px;flex:none}
 .ring svg{transform:rotate(-90deg)}
-.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:.95rem}
+.ring b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:1px;font-size:1.05rem;font-weight:700;padding-top:2px}
+.ring b small{font-size:.75rem;margin-inline-start:1px;color:var(--muted)}
 .hint{color:var(--muted);text-align:center;font-size:.9rem;margin-top:auto;padding-top:24px}
 .hint a{color:var(--cyan);text-decoration:none}
 .bar{height:8px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden;flex:1}
 .bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--cyan),var(--violet));transition:width .4s ease}
 .row{display:flex;align-items:center;gap:14px}
 .icon{width:44px;height:44px;border-radius:14px;border:1px solid var(--stroke);background:var(--glass);color:var(--text);font-size:1.3rem;cursor:pointer;display:grid;place-items:center}
-.count{color:var(--muted);font-size:.95rem;min-width:56px;text-align:end}
+.count{color:var(--muted);font-size:.9rem;white-space:nowrap;text-align:end}
 .stage{flex:1;display:flex;flex-direction:column;justify-content:center;margin:22px 0;perspective:1200px}
 .card{position:relative;width:100%;min-height:320px;cursor:pointer;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
 .card.flip{transform:rotateY(180deg)}
@@ -71,8 +72,8 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:12p
 .end h2{font-size:1.7rem;margin:6px 0}
 .stats{display:flex;gap:12px;margin:22px 0 10px}
 .stat{flex:1;padding:16px 8px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid var(--stroke)}
-.stat b{display:block;font-size:1.8rem}
-.stat span{color:var(--muted);font-size:.9rem}
+.stat b{display:block;font-size:1.7rem}
+.stat span{color:var(--muted);font-size:.8rem;line-height:1.4;display:block;margin-top:2px}
 .err{padding:20px;color:var(--warn)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
