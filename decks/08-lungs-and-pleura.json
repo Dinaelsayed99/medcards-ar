@@ -1,0 +1,652 @@
+{
+ "title": "Anatomy: Lungs and Pleura",
+ "lang": "en",
+ "subject": "Anatomy",
+ "source": "Respiratory module, lungs and pleura anatomy (own wording)",
+ "cards": [
+  {
+   "front": "What is the shape of each lung?",
+   "back": "Conical, with an apex, a base, three borders and two surfaces.",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "Name the three borders of the lung.",
+   "back": "Anterior, posterior and inferior.",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "Name the two surfaces of the lung.",
+   "back": "Costal and medial (mediastinal).",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "How far does the lung apex project above the clavicle?",
+   "back": "About 2.5 cm above the medial third of the clavicle.",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "What groove does the lung apex bear?",
+   "back": "One for the subclavian artery.",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "What rests on the base of the lung?",
+   "back": "The diaphragm.",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "Which border of the lung is thin and overlaps the heart?",
+   "back": "The anterior border.",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "What does the anterior border of the left lung show?",
+   "back": "The cardiac notch and the lingula.",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "Which fissure is present in both lungs?",
+   "back": "The oblique fissure.",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "Which fissure is found only in the right lung?",
+   "back": "The horizontal fissure.",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "What does the horizontal fissure separate?",
+   "back": "The superior lobe from the middle lobe.",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "What is the lingula?",
+   "back": "The part of the left superior lobe that corresponds to the right middle lobe.",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "How many lobes does each lung have?",
+   "back": "Right: 3 (superior, middle, inferior). Left: 2 (superior, inferior).",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "Which fissure marks the lower lobe in both lungs?",
+   "back": "The oblique fissure.",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "What is the surface marking of the horizontal fissure?",
+   "back": "From the 4th costal cartilage to meet the oblique fissure at the 5th rib in the midaxillary line.",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "What is the surface marking of the oblique fissure?",
+   "back": "From the T3-T4 spine, along the 5th rib laterally, to the 6th costal cartilage.",
+   "tags": [
+    "lung"
+   ]
+  },
+  {
+   "front": "What is a bronchopulmonary segment?",
+   "back": "A lung portion supplied by one segmental (tertiary) bronchus and its own pulmonary artery branch.",
+   "tags": [
+    "segments"
+   ]
+  },
+  {
+   "front": "What is the shape of a bronchopulmonary segment?",
+   "back": "Pyramidal, with its apex toward the hilum.",
+   "tags": [
+    "segments"
+   ]
+  },
+  {
+   "front": "What lies at the centre of a segment?",
+   "back": "The segmental bronchus and the pulmonary artery branch.",
+   "tags": [
+    "segments"
+   ]
+  },
+  {
+   "front": "Where do the intersegmental veins run?",
+   "back": "Between segments, in connective tissue septa.",
+   "tags": [
+    "segments"
+   ]
+  },
+  {
+   "front": "How many segments does the right lung have?",
+   "back": "Ten.",
+   "tags": [
+    "segments"
+   ]
+  },
+  {
+   "front": "Why can a segment be removed alone?",
+   "back": "It has its own bronchus and artery, and its veins lie between segments.",
+   "tags": [
+    "segments"
+   ]
+  },
+  {
+   "front": "Which lung positions cause aspiration into the posterior superior lobe segment when lying supine?",
+   "back": "Right lung, posterior segment of the upper lobe and apical segment of the lower lobe.",
+   "tags": [
+    "segments"
+   ]
+  },
+  {
+   "front": "Where does aspirated material go in an upright patient?",
+   "back": "Into the posterior basal segment.",
+   "tags": [
+    "segments"
+   ]
+  },
+  {
+   "front": "What is the hilum of the lung?",
+   "back": "The area on the mediastinal surface where structures enter and leave.",
+   "tags": [
+    "hilum"
+   ]
+  },
+  {
+   "front": "What is the root of the lung?",
+   "back": "The bundle of structures entering and leaving the lung, wrapped in a pleural sleeve.",
+   "tags": [
+    "hilum"
+   ]
+  },
+  {
+   "front": "Name the main contents of the lung root.",
+   "back": "Main bronchus, pulmonary artery, two pulmonary veins, bronchial vessels, lymphatics and nerves.",
+   "tags": [
+    "hilum"
+   ]
+  },
+  {
+   "front": "What is the order from top to bottom of the right hilum?",
+   "back": "Bronchus, artery, veins.",
+   "tags": [
+    "hilum"
+   ]
+  },
+  {
+   "front": "What is the order from top to bottom of the left hilum?",
+   "back": "Artery, bronchus, veins.",
+   "tags": [
+    "hilum"
+   ]
+  },
+  {
+   "front": "Which structure lies most superior at the right hilum?",
+   "back": "The (eparterial) bronchus.",
+   "tags": [
+    "hilum"
+   ]
+  },
+  {
+   "front": "Which structure lies most superior at the left hilum?",
+   "back": "The pulmonary artery.",
+   "tags": [
+    "hilum"
+   ]
+  },
+  {
+   "front": "Where are the pulmonary veins at both hila?",
+   "back": "Anterior and lowest.",
+   "tags": [
+    "hilum"
+   ]
+  },
+  {
+   "front": "Where does the phrenic nerve lie in relation to the root?",
+   "back": "In front of the root.",
+   "tags": [
+    "hilum"
+   ]
+  },
+  {
+   "front": "Where does the vagus nerve lie in relation to the root?",
+   "back": "Behind the root.",
+   "tags": [
+    "hilum"
+   ]
+  },
+  {
+   "front": "What arches over the right lung root?",
+   "back": "The azygos vein.",
+   "tags": [
+    "hilum"
+   ]
+  },
+  {
+   "front": "What arches over the left lung root?",
+   "back": "The aortic arch.",
+   "tags": [
+    "hilum"
+   ]
+  },
+  {
+   "front": "What is the pulmonary ligament?",
+   "back": "A double pleural fold hanging below the root, letting the inferior pulmonary vein descend.",
+   "tags": [
+    "hilum"
+   ]
+  },
+  {
+   "front": "What does the right lung base rest against below the diaphragm?",
+   "back": "The right lobe of the liver.",
+   "tags": [
+    "relations"
+   ]
+  },
+  {
+   "front": "What lies under the diaphragm beneath the left lung base?",
+   "back": "The left lobe of the liver, the stomach fundus and the spleen.",
+   "tags": [
+    "relations"
+   ]
+  },
+  {
+   "front": "What impressions are on the right lung medial surface?",
+   "back": "SVC, azygos arch, esophagus, IVC and right atrium.",
+   "tags": [
+    "relations"
+   ]
+  },
+  {
+   "front": "What impressions are on the left lung medial surface?",
+   "back": "Aortic arch, descending aorta, left ventricle and esophagus.",
+   "tags": [
+    "relations"
+   ]
+  },
+  {
+   "front": "Which lung has the larger, deeper cardiac impression?",
+   "back": "The left lung.",
+   "tags": [
+    "relations"
+   ]
+  },
+  {
+   "front": "How do the right and left lungs differ in size?",
+   "back": "Right is broader, shorter and heavier; left is narrower, longer and lighter.",
+   "tags": [
+    "compare"
+   ]
+  },
+  {
+   "front": "Which vessels carry blood for gas exchange to the lung?",
+   "back": "The pulmonary arteries, carrying deoxygenated blood.",
+   "tags": [
+    "blood"
+   ]
+  },
+  {
+   "front": "Which vessels feed the lung tissue and bronchi?",
+   "back": "The bronchial arteries (from the thoracic aorta), carrying oxygenated blood.",
+   "tags": [
+    "blood"
+   ]
+  },
+  {
+   "front": "Where do the bronchial veins drain?",
+   "back": "Into the azygos and hemiazygos veins.",
+   "tags": [
+    "blood"
+   ]
+  },
+  {
+   "front": "How many pulmonary veins return blood to the left atrium?",
+   "back": "Four.",
+   "tags": [
+    "blood"
+   ]
+  },
+  {
+   "front": "What are the two lymphatic plexuses of the lung?",
+   "back": "Superficial (subpleural) and deep (along bronchi and vessels).",
+   "tags": [
+    "lymph"
+   ]
+  },
+  {
+   "front": "What is the route of lung lymph drainage?",
+   "back": "Pulmonary, bronchopulmonary (hilar), tracheobronchial, paratracheal, then bronchomediastinal trunk.",
+   "tags": [
+    "lymph"
+   ]
+  },
+  {
+   "front": "Where does the left bronchomediastinal trunk end?",
+   "back": "In the thoracic duct.",
+   "tags": [
+    "lymph"
+   ]
+  },
+  {
+   "front": "Where does the right bronchomediastinal trunk end?",
+   "back": "In the right lymphatic duct.",
+   "tags": [
+    "lymph"
+   ]
+  },
+  {
+   "front": "Which tumours may spread to the opposite mediastinal nodes?",
+   "back": "Left lower lobe tumours.",
+   "tags": [
+    "lymph"
+   ]
+  },
+  {
+   "front": "Where do the pulmonary plexuses lie?",
+   "back": "In front of and behind the lung root.",
+   "tags": [
+    "nerve"
+   ]
+  },
+  {
+   "front": "What effect does vagal (parasympathetic) supply have on bronchi?",
+   "back": "Constricts them and increases glandular secretion.",
+   "tags": [
+    "nerve"
+   ]
+  },
+  {
+   "front": "What effect does sympathetic supply have on bronchi?",
+   "back": "Dilates them and reduces secretion.",
+   "tags": [
+    "nerve"
+   ]
+  },
+  {
+   "front": "Which spinal levels give sympathetic fibres to the lung?",
+   "back": "T2 to T4/5.",
+   "tags": [
+    "nerve"
+   ]
+  },
+  {
+   "front": "How do beta-2 agonists relate to the bronchial nerve supply?",
+   "back": "They mimic sympathetic dilation of the bronchi.",
+   "tags": [
+    "nerve"
+   ]
+  },
+  {
+   "front": "What is the pleura?",
+   "back": "A double-layered closed serous sac.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "Where does the visceral pleura lie?",
+   "back": "Stuck to the lung surface, including the fissures.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "Where does the parietal pleura lie?",
+   "back": "Against the thoracic wall, mediastinum and diaphragm.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "What is the pleural cavity?",
+   "back": "A potential space between the two layers holding a thin film of fluid.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "What does pleural fluid do?",
+   "back": "Lubricates the surfaces and holds the lung to the chest wall by surface tension.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "Where do the two pleural layers become continuous?",
+   "back": "At the hilum, forming the root and pulmonary ligament.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "Name the four parts of the parietal pleura.",
+   "back": "Costal, mediastinal, diaphragmatic and cervical.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "What nerve runs in the mediastinal pleura?",
+   "back": "The phrenic nerve.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "What is the cervical pleura (cupola)?",
+   "back": "The pleural dome that rises through the thoracic inlet above the first rib.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "What is Sibson's fascia?",
+   "back": "The suprapleural membrane, a fascial roof from the first rib to the C7 transverse process.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "Which procedures risk puncturing the pleural dome?",
+   "back": "Subclavian catheterisation, supraclavicular brachial plexus block and stab wounds, causing pneumothorax.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "What does a Pancoast tumour cause?",
+   "back": "Horner syndrome and C8-T1 pain, from apical invasion.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "What is the costodiaphragmatic recess?",
+   "back": "The lowest pleural space, between costal pleura and diaphragm, where fluid collects when upright.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "What is the costomediastinal recess?",
+   "back": "The anterior space between costal and mediastinal pleura, into which the lung expands (larger on the left).",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "Which pleural areas are sensitive to pain?",
+   "back": "The parietal pleura. The visceral pleura senses stretch only.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "Which nerves supply the costal parietal pleura?",
+   "back": "The intercostal nerves.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "Which nerve supplies the central diaphragmatic and mediastinal pleura?",
+   "back": "The phrenic nerve (C3 to C5).",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "Why is central diaphragmatic pleura irritation felt in the shoulder tip?",
+   "back": "Phrenic afferents refer pain to the C4 dermatome.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "Which arteries supply the parietal pleura?",
+   "back": "Intercostal, internal thoracic, musculophrenic, superior phrenic and pericardiacophrenic arteries.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "Which artery supplies the visceral pleura?",
+   "back": "The bronchial arteries, with pulmonary contribution.",
+   "tags": [
+    "pleura"
+   ]
+  },
+  {
+   "front": "What are the lung inferior border levels?",
+   "back": "6th rib midclavicular, 8th rib midaxillary, 10th rib paravertebral.",
+   "tags": [
+    "surface"
+   ]
+  },
+  {
+   "front": "What are the pleural inferior border levels?",
+   "back": "8th rib midclavicular, 10th rib midaxillary, 12th rib paravertebral.",
+   "tags": [
+    "surface"
+   ]
+  },
+  {
+   "front": "What is the memory rule for lung and pleura limits?",
+   "back": "6-8-10 for lung, 8-10-12 for pleura.",
+   "tags": [
+    "surface"
+   ]
+  },
+  {
+   "front": "How much pleural fluid is normal?",
+   "back": "About 5 to 10 mL.",
+   "tags": [
+    "clinical"
+   ]
+  },
+  {
+   "front": "How much effusion blunts the costophrenic angle on X-ray?",
+   "back": "About 200 to 300 mL.",
+   "tags": [
+    "clinical"
+   ]
+  },
+  {
+   "front": "What signs suggest a pleural effusion?",
+   "back": "Dullness on percussion and reduced breath sounds.",
+   "tags": [
+    "clinical"
+   ]
+  },
+  {
+   "front": "Where is the needle placed in thoracentesis?",
+   "back": "Just above the lower rib, to avoid the neurovascular bundle.",
+   "tags": [
+    "clinical"
+   ]
+  },
+  {
+   "front": "What layers does a thoracentesis needle cross?",
+   "back": "Skin, fascia, intercostal muscles, then parietal pleura.",
+   "tags": [
+    "clinical"
+   ]
+  },
+  {
+   "front": "What is obstructive atelectasis?",
+   "back": "Lung collapse after bronchial blockage, as air is absorbed behind a plug, tumour or foreign body.",
+   "tags": [
+    "clinical"
+   ]
+  },
+  {
+   "front": "Where does the mediastinum shift in obstructive collapse?",
+   "back": "Toward the collapsed lung.",
+   "tags": [
+    "clinical"
+   ]
+  },
+  {
+   "front": "Which cause of collapse is by compression?",
+   "back": "Pneumothorax or pleural effusion.",
+   "tags": [
+    "clinical"
+   ]
+  },
+  {
+   "front": "How does bronchogenic carcinoma cause hoarseness?",
+   "back": "Invasion of the left recurrent laryngeal nerve under the aortic arch.",
+   "tags": [
+    "clinical"
+   ]
+  },
+  {
+   "front": "What does phrenic nerve invasion by lung cancer cause?",
+   "back": "A raised hemidiaphragm.",
+   "tags": [
+    "clinical"
+   ]
+  },
+  {
+   "front": "What does SVC compression by lung cancer cause?",
+   "back": "Facial swelling (SVC syndrome).",
+   "tags": [
+    "clinical"
+   ]
+  },
+  {
+   "front": "What is a normal cardiothoracic ratio on chest X-ray?",
+   "back": "Below 50%.",
+   "tags": [
+    "clinical"
+   ]
+  }
+ ]
+}
