@@ -12,6 +12,12 @@
   "count": 20
  },
  {
+  "id": "03-lung-tumours",
+  "title": "Lung Tumours (Lab 3)",
+  "subject": "Pathology",
+  "count": 17
+ },
+ {
   "id": "respiratory-basics",
   "title": "Respiratory System Basics",
   "subject": "Physiology & Anatomy",
