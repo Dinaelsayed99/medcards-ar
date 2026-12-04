@@ -1,8 +1,8 @@
 {
-  "title": "اسم الدك هنا",
-  "source": "ملاحظاتي",
+  "title": "Your deck name",
+  "source": "my own notes",
   "cards": [
-    { "front": "السؤال الأول", "back": "الإجابة الأولى" },
-    { "front": "السؤال التاني", "back": "الإجابة التانية" }
+    { "front": "First question?", "back": "First answer." },
+    { "front": "Second question?", "back": "Second answer." }
   ]
 }
