@@ -1,5 +1,11 @@
 [
  {
+  "id": "01-copd-pathology",
+  "title": "COPD Pathology (Lab 1)",
+  "subject": "Pathology",
+  "count": 22
+ },
+ {
   "id": "respiratory-basics",
   "title": "Respiratory System Basics",
   "subject": "Physiology & Anatomy",
