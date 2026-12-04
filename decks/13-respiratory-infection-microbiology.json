@@ -1,0 +1,148 @@
+{
+ "title": "Microbiology of Respiratory Tract Infections",
+ "lang": "en",
+ "subject": "Microbiology",
+ "source": "Respiratory module, RTI microbiology lab (own wording)",
+ "cards": [
+  {
+   "front": "What is the Gram stain appearance of Streptococcus pneumoniae?",
+   "back": "Gram-positive, lancet-shaped diplococci, sometimes short chains, capsulated.",
+   "tags": [
+    "pneumococcus"
+   ]
+  },
+  {
+   "front": "What hemolysis does S. pneumoniae show on blood agar?",
+   "back": "Alpha hemolysis, a greenish discoloration.",
+   "tags": [
+    "pneumococcus"
+   ]
+  },
+  {
+   "front": "What atmosphere does S. pneumoniae grow best in?",
+   "back": "5 to 10% CO2 (candle jar).",
+   "tags": [
+    "pneumococcus"
+   ]
+  },
+  {
+   "front": "How does S. pneumoniae respond to optochin?",
+   "back": "It is sensitive.",
+   "tags": [
+    "pneumococcus"
+   ]
+  },
+  {
+   "front": "How does S. pneumoniae respond to bile?",
+   "back": "It is bile soluble.",
+   "tags": [
+    "pneumococcus"
+   ]
+  },
+  {
+   "front": "Which sugar does S. pneumoniae ferment?",
+   "back": "Inulin.",
+   "tags": [
+    "pneumococcus"
+   ]
+  },
+  {
+   "front": "Which tests separate S. pneumoniae from viridans streptococci?",
+   "back": "Optochin sensitivity, bile solubility and inulin fermentation.",
+   "tags": [
+    "pneumococcus"
+   ]
+  },
+  {
+   "front": "Why does bile clear a pneumococcal broth?",
+   "back": "It activates autolysin, which breaks down the cell wall.",
+   "tags": [
+    "pneumococcus"
+   ]
+  },
+  {
+   "front": "What is the Quellung test?",
+   "back": "Mixing pneumococci with type-specific antiserum, which makes the capsule swell into a halo.",
+   "tags": [
+    "pneumococcus"
+   ]
+  },
+  {
+   "front": "What is the Gram stain of Haemophilus influenzae?",
+   "back": "Gram-negative coccobacilli.",
+   "tags": [
+    "haemophilus"
+   ]
+  },
+  {
+   "front": "Are most H. influenzae capsulated?",
+   "back": "No. About 75% are uncapsulated.",
+   "tags": [
+    "haemophilus"
+   ]
+  },
+  {
+   "front": "Which growth factors does H. influenzae need?",
+   "back": "Hemin (X factor) and NAD (V factor).",
+   "tags": [
+    "haemophilus"
+   ]
+  },
+  {
+   "front": "Which medium grows H. influenzae?",
+   "back": "Chocolate agar.",
+   "tags": [
+    "haemophilus"
+   ]
+  },
+  {
+   "front": "Why does chocolate agar work for H. influenzae?",
+   "back": "Heating the blood lyses red cells, releasing X and V factors.",
+   "tags": [
+    "haemophilus"
+   ]
+  },
+  {
+   "front": "How does the X and V factor test read for H. influenzae?",
+   "back": "Growth only around the disc with both X and V.",
+   "tags": [
+    "haemophilus"
+   ]
+  },
+  {
+   "front": "What is the Gram stain of Klebsiella pneumoniae?",
+   "back": "Gram-negative, encapsulated rods.",
+   "tags": [
+    "klebsiella"
+   ]
+  },
+  {
+   "front": "What do Klebsiella colonies look like on MacConkey agar?",
+   "back": "Pink, mucoid, lactose-fermenting colonies.",
+   "tags": [
+    "klebsiella"
+   ]
+  },
+  {
+   "front": "What type of medium is MacConkey agar?",
+   "back": "A differential (indicator) medium for Gram-negative bacteria.",
+   "tags": [
+    "klebsiella"
+   ]
+  },
+  {
+   "front": "What is the colony of Mycoplasma pneumoniae like?",
+   "back": "A fried-egg colony with a dense granular centre and a flat translucent edge.",
+   "tags": [
+    "mycoplasma"
+   ]
+  },
+  {
+   "front": "Why does Mycoplasma pneumoniae form a fried-egg colony?",
+   "back": "It has no cell wall, so growth spreads into the agar as a dense centre with a flat edge.",
+   "tags": [
+    "mycoplasma"
+   ]
+  }
+ ]
+}
