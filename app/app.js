@@ -46,15 +46,17 @@ async function home() {
   }
 }
 
-async function study(id, all = false) {
+async function study(id, all = false, tag = null)  {
   let deck;
   try { deck = await getJSON(`../decks/${encodeURIComponent(id)}.json`); }
   catch { return home(); }
   const st = load();
   const now = Date.now();
   const all_ = deck.cards.map((c, i) => ({ c, key: `${id}:${i}` }));
-  const queue = all ? all_.slice() : all_.filter(x => !st[x.key] || st[x.key].due <= now);
+  const pool = tag ? all_.filter(x => (x.c.tags || []).includes(tag)) : all_;
+  const queue = all ? pool.slice() : pool.filter(x => !st[x.key] || st[x.key].due <= now);
   const total = queue.length;
+  const tags = [...new Set(deck.cards.flatMap(c => c.tags || []))];
   let known = 0, firstTry = 0, flipped = false;
   const retried = new Set();
   if (!total) return finish(true);
@@ -67,6 +69,7 @@ async function study(id, all = false) {
       <div class="row"><button class="icon" id="back" aria-label="رجوع">→</button>
         <div class="bar"><i style="width:${total ? done / total * 100 : 0}%"></i></div>
         <div class="count">بطاقة ${nf(pos)} من ${nf(total)}</div></div>
+         ${tags.length ? `<select id="tagsel" class="tagsel"><option value="">الكل</option>${tags.map(t => `<option value="${esc(t)}"${t === tag ? " selected" : ""}>${esc(t)}</option>`).join("")}</select>` : ""}
       <div class="stage"><div class="card" id="card">
         <div class="face glass front"><span class="tag">السؤال</span><div class="txt" dir="auto">${esc(c.front)}</div><span class="tap">اضغط لقلب البطاقة</span></div>
         <div class="face glass back"><span class="tag">الإجابة</span><div class="txt" dir="auto">${esc(c.back)}</div></div>
@@ -81,6 +84,8 @@ async function study(id, all = false) {
     document.getElementById("back").onclick = home;
     document.getElementById("ok").onclick = () => grade(true);
     document.getElementById("no").onclick = () => grade(false);
+    const sel = document.getElementById("tagsel");
+    if (sel) sel.onchange = () => study(id, all, sel.value || null);
   }
 
   function grade(ok) {
@@ -100,7 +105,7 @@ async function study(id, all = false) {
       ${empty ? "" : `<div class="stats"><div class="stat"><b>${nf(total)}</b><span>راجعت</span></div><div class="stat"><b>${nf(firstTry)}</b><span>عرفتها من أول مرة</span></div><div class="stat"><b>${nf(retried.size)}</b><span>احتاجت إعادة</span></div></div>`}
       <button class="btn main" id="again">راجع الدك كله تاني</button>
       <button class="btn ghost" id="home">الرجوع للدكات</button></div>`;
-    document.getElementById("again").onclick = () => study(id, true);
+    document.getElementById("again").onclick = () => study(id, true, tag);
     document.getElementById("home").onclick = home;
   }
 }
