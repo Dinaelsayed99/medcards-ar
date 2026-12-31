@@ -1,0 +1,98 @@
+{
+ "title": "Cardiovascular Basics",
+ "lang": "en",
+ "subject": "Physiology",
+ "source": "OpenStax Anatomy and Physiology 2e, Chapter 19: The Cardiovascular System; cards written in original wording",
+ "cards": [
+  {
+   "front": "Which heart chamber pumps blood into the pulmonary trunk?",
+   "back": "The right ventricle. It sends deoxygenated blood through the pulmonary valve toward the lungs.",
+   "tags": ["anatomy", "pulmonary-circulation"]
+  },
+  {
+   "front": "Which heart chamber pumps oxygenated blood into the aorta?",
+   "back": "The left ventricle, through the aortic valve.",
+   "tags": ["anatomy", "systemic-circulation"]
+  },
+  {
+   "front": "What is the main role of the atrioventricular valves?",
+   "back": "They prevent backflow from the ventricles into the atria when the ventricles contract.",
+   "tags": ["valves"]
+  },
+  {
+   "front": "When are the semilunar valves open?",
+   "back": "During ventricular ejection, when ventricular pressure exceeds pressure in the aorta and pulmonary trunk.",
+   "tags": ["valves", "cardiac-cycle"]
+  },
+  {
+   "front": "What does systole mean?",
+   "back": "Contraction of a heart chamber; in common usage without a qualifier, ventricular systole.",
+   "tags": ["cardiac-cycle"]
+  },
+  {
+   "front": "What does diastole mean?",
+   "back": "Relaxation of a heart chamber, during which it fills; in common usage without a qualifier, ventricular diastole.",
+   "tags": ["cardiac-cycle"]
+  },
+  {
+   "front": "What is cardiac output?",
+   "back": "The volume of blood pumped by one ventricle per minute. It equals heart rate multiplied by stroke volume.",
+   "tags": ["cardiac-output"]
+  },
+  {
+   "front": "What is stroke volume?",
+   "back": "The amount of blood ejected by one ventricle during one contraction: end-diastolic volume minus end-systolic volume.",
+   "tags": ["cardiac-output"]
+  },
+  {
+   "front": "What is preload?",
+   "back": "The degree of ventricular stretch at the end of diastole; it reflects venous filling and end-diastolic volume.",
+   "tags": ["cardiac-output"]
+  },
+  {
+   "front": "What is afterload?",
+   "back": "The resistance the ventricle must overcome to eject blood, especially arterial pressure and outflow-tract resistance.",
+   "tags": ["cardiac-output"]
+  },
+  {
+   "front": "Which cells normally set the heart's pace?",
+   "back": "Sinoatrial (SA) node cells, because they generate spontaneous action potentials at the fastest intrinsic rate.",
+   "tags": ["conduction"]
+  },
+  {
+   "front": "Why is conduction through the atrioventricular node delayed?",
+   "back": "The delay lets the atria finish contracting and the ventricles fill before ventricular excitation begins.",
+   "tags": ["conduction"]
+  },
+  {
+   "front": "What does the QRS complex on an ECG represent?",
+   "back": "Ventricular depolarization, which precedes ventricular contraction. Atrial repolarization is usually hidden within it.",
+   "tags": ["ecg"]
+  },
+  {
+   "front": "What does the T wave represent?",
+   "back": "Ventricular repolarization.",
+   "tags": ["ecg"]
+  },
+  {
+   "front": "Which blood vessels have the largest role in regulating systemic vascular resistance?",
+   "back": "Arterioles. Their smooth-muscle contraction and relaxation change vessel diameter and resistance.",
+   "tags": ["vessels", "blood-pressure"]
+  },
+  {
+   "front": "Why is capillary blood flow slow?",
+   "back": "Capillaries collectively have a very large total cross-sectional area, which slows flow and allows time for exchange.",
+   "tags": ["capillaries", "hemodynamics"]
+  },
+  {
+   "front": "What are the two main pressures driving bulk fluid movement across capillaries?",
+   "back": "Hydrostatic pressure pushes fluid out of capillaries, while plasma colloid osmotic pressure tends to pull fluid in.",
+   "tags": ["capillaries", "fluid-exchange"]
+  },
+  {
+   "front": "How does the baroreceptor reflex respond to a sudden rise in arterial pressure?",
+   "back": "Increased baroreceptor firing reduces sympathetic activity and increases parasympathetic activity, lowering heart rate and helping bring pressure back down.",
+   "tags": ["blood-pressure", "reflex"]
+  }
+ ]
+}
