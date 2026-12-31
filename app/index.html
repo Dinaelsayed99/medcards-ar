@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#070B14; --text:#EAF0FF; --muted:#8C98B8;
+  --bg:#070B14; --text:#eaf0ff; --muted:#8C98B8;
   --cyan:#22D3EE; --violet:#8B5CF6; --good:#34D399; --warn:#FB7185;
   --glass:rgba(255,255,255,.06); --stroke:rgba(255,255,255,.12);
   --r:20px;
@@ -74,6 +74,8 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:12p
 .stat{flex:1;padding:16px 8px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid var(--stroke)}
 .stat b{display:block;font-size:1.7rem}
 .stat span{color:var(--muted);font-size:.8rem;line-height:1.4;display:block;margin-top:2px}
+.tagsel{width:100%;margin:0 0 14px;padding:12px 14px;border-radius:14px;border:1px solid var(--stroke);background:var(--glass);color:var(--text);font:inherit}
+.tagsel option{color:#000}
 .err{padding:20px;color:var(--warn)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
